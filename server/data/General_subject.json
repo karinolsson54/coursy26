@@ -1,0 +1,56 @@
+{
+  "Matematik": ["Matematik"],
+  "Matematik (huvudområde vid SLU: Matematisk statistik)": ["Matematik"],
+  "Finansiell matematik": ["Matematik", "Ekonomi"],
+
+  "Biologi": ["Biologi"],
+  "Medicinsk vetenskap": ["Biologi"],
+  "Molekylär bioteknik": ["Biologi", "Kemi"],
+  "Tillämpad bioteknik": ["Biologi", "Kemi"],
+
+  "Kemi": ["Kemi"],
+  "Farmaceutisk kemi": ["Kemi"],
+  "Farmaceutisk vetenskap": ["Kemi", "Biologi"],
+  "Läkemedelsutveckling": ["Kemi", "Biologi"],
+  "Läkemedelsanvändning": ["Kemi", "Samhälle"],
+
+  "Fysik": ["Fysik"],
+  "Teknik": ["Fysik"],
+  "Kvantteknologi": ["Fysik"],
+  "Elektroteknik": ["Fysik"],
+  "Biofysik": ["Fysik", "Biologi"],
+  "Materialteknik": ["Fysik", "Kemi"],
+  "Materialvetenskap": ["Fysik", "Kemi"],
+  "Energiteknik": ["Fysik", "Miljö"],
+  "Batteriteknik": ["Fysik", "Kemi"],
+  "Förnybar elproduktion": ["Fysik", "Miljö"],
+  "Vindkraftsprojektering": ["Fysik", "Miljö"],
+
+  "Datavetenskap": ["IT"],
+  "Bildanalys och maskininlärning": ["IT"],
+  "Dataanalys": ["IT", "Matematik"],
+  "Tillämpad beräkningsvetenskap": ["IT", "Matematik"],
+  "Inbyggda system": ["IT", "Fysik"],
+  "Bioinformatik": ["IT", "Biologi"],
+  "Människa-datorinteraktion": ["IT", "Samhälle"],
+
+  "Miljövetenskap": ["Miljö"],
+  "Miljövetenskap (huvudområde vid SLU)": ["Miljö"],
+  "Geovetenskap": ["Miljö"],
+  "Geovetenskap (huvudområde vid SLU: Markvetenskap)": ["Miljö"],
+  "Vattenteknik": ["Miljö"],
+  "Hållbar energiomställning": ["Miljö", "Fysik"],
+  "Hållbar utveckling": ["Miljö", "Samhälle"],
+
+  "Företagsekonomi": ["Ekonomi"],
+  "Nationalekonomi": ["Ekonomi"],
+  "Industriell teknik": ["Ekonomi"],
+  "Ekonomisk historia": ["Ekonomi", "Samhälle"],
+
+  "System i teknik och samhälle": ["Samhälle"],
+  "Geografi": ["Samhälle"],
+  "Samhällsgeografi": ["Samhälle"],
+  "Idéhistoria": ["Samhälle"],
+  "Teoretisk filosofi": ["Samhälle"],
+  "Kulturgeografi": ["Samhälle", "Ekonomi"]
+}
