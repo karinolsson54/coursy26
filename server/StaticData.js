@@ -95,7 +95,7 @@ StaticData.prototype.getRandomCourseQuestion = function (lang) {
 var allPrograms = [];
 
 // Build a list of programs with their courses and classifications.
-jStaticData.prototype.buildPrograms = function () {
+StaticData.prototype.buildPrograms = function () {
   const programs = {};
   const courses = this.studyData.courses;
 
