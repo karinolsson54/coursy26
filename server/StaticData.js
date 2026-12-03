@@ -17,6 +17,8 @@ function StaticData() {
     },
     classificationsProfiles_en: loadJSON("classifications-profiles_en.json")
   };
+
+  this.programs = this.buildPrograms();
 }
 
 StaticData.prototype.getUILabels = function (lang) {
@@ -89,6 +91,33 @@ StaticData.prototype.getRandomCourseQuestion = function (lang) {
       : `Which program includes the course ${courseName}?`,
     a: answers
   };
+};
+var allPrograms = [];
+
+
+
+StaticData.prototype.buildPrograms = function () {
+  const programs = {};
+  const courses = this.studyData.courses;
+
+  for (const courseCode in courses) {
+    const course = courses[courseCode];
+
+    for (const p of course.in_programs || []) {
+      if (!programs[p.program]) {
+        programs[p.program] = { code: p.program, courses: [] };
+      }
+
+      programs[p.program].courses.push({
+        code: courseCode,
+        credits: course.credits,
+        classifications: course.classifications || []
+      });
+    }
+  }
+  this.allPrograms = Object.values(programs);
+  console.log(programs["TTE2Y"]);
+  return programs;
 };
 
 export { StaticData };
