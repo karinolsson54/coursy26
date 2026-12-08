@@ -15,8 +15,9 @@ function StaticData() {
       en: loadJSON("course_names_en.json"),
       sv: loadJSON("course_names_sv.json")
     },
-    classificationsProfiles_en: loadJSON("classifications-profiles_en.json")
-  };
+    classificationsProfiles_en: loadJSON("classifications-profiles_en.json"),
+    subjects_sv: loadJSON("general_subject.json")
+  }; 
 
   this.programs = this.buildPrograms();
 }
@@ -98,9 +99,19 @@ var allPrograms = [];
 StaticData.prototype.buildPrograms = function () {
   const programs = {};
   const courses = this.studyData.courses;
-
+  
   for (const courseCode in courses) {
     const course = courses[courseCode];
+    const subjects = [];
+
+    for (const classification of course.classifications || []) {
+        const subjectName = classification.replace(/\s+[A-Z]\d[A-Z]$/, "");
+        const mappedSubjects = this.studyData.subjects_sv[subjectName] || [];
+
+        for (const subject of mappedSubjects) {
+          subjects.push(subject);
+        }
+      }
 
     for (const p of course.in_programs || []) {
       if (!programs[p.program]) {
@@ -110,9 +121,16 @@ StaticData.prototype.buildPrograms = function () {
       programs[p.program].courses.push({
         code: courseCode,
         credits: course.credits,
-        classifications: course.classifications || []
+        classifications: course.classifications || [],
+        subjects: subjects
       });
+
+      
+    
     }
+
+
+    
   }
   this.allPrograms = Object.values(programs);
   return programs;
