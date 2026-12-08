@@ -1,0 +1,70 @@
+<template>
+  <header class="top-bar">
+    <section>
+        <h1>Programkompassen</h1>
+    </section>
+    <section class="room-controls">
+    <button class="CreateRoom" @click="router.push({ name: 'CreateView' })">Skapa rum</button>
+    <input class="JoinRoom" type="text" v-model="roomId" placeholder="Ange rum-id">
+     <button class="StartView" @click="router.push({ name: 'Start' })">Till start</button>
+    </section>
+  </header>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
+
+const roomId = ref('')
+
+function joinRoom() {
+    router.push({ name: 'LobbyView',
+        params: { roomId: roomId.value.trim() } /* Trim() tar bort ev. blanksteg i början och slutet */
+    })
+}
+</script>
+
+<style scoped>
+.top-bar {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  width: 100%;
+  min-height: 5rem;
+  background-color: rgb(153, 0, 0);
+}
+
+.top-bar h1 {
+  color: white;
+}
+
+.room-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+
+.CreateRoom, .StartView {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  min-width: 200px;
+  cursor: pointer;
+}
+
+.JoinRoom {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: text;
+}
+
+</style>

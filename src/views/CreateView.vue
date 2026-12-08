@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <!-- <div>
     Poll link: 
     <input type="text" v-model="pollId">
     <button v-on:click="createPoll">
@@ -33,7 +33,9 @@
     </button>
     <router-link v-bind:to="'/result/' + pollId">Check result</router-link>
     Data: {{ pollData }}
-  </div>
+  </div>-->
+
+  
 </template>
 
 <script>

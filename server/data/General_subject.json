@@ -3,16 +3,16 @@
   "Matematik (huvudområde vid SLU: Matematisk statistik)": ["Matematik"],
   "Finansiell matematik": ["Matematik", "Ekonomi"],
 
-  "Biologi": ["Biologi"],
-  "Medicinsk vetenskap": ["Biologi"],
-  "Molekylär bioteknik": ["Biologi", "Kemi"],
-  "Tillämpad bioteknik": ["Biologi", "Kemi"],
-
-  "Kemi": ["Kemi"],
+    "Kemi": ["Kemi"],
   "Farmaceutisk kemi": ["Kemi"],
   "Farmaceutisk vetenskap": ["Kemi", "Biologi"],
   "Läkemedelsutveckling": ["Kemi", "Biologi"],
   "Läkemedelsanvändning": ["Kemi", "Samhälle"],
+
+  "Biologi": ["Biologi"],
+  "Medicinsk vetenskap": ["Biologi"],
+  "Molekylär bioteknik": ["Biologi", "Kemi"],
+  "Tillämpad bioteknik": ["Biologi", "Kemi"],
 
   "Fysik": ["Fysik"],
   "Teknik": ["Fysik"],

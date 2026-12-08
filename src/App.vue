@@ -1,13 +1,40 @@
 <script setup>
 import { RouterView } from 'vue-router'
+import SubjectPanel from '@/components/Ämnespanel.vue'
+import TopBar from '@/components/TopBar.vue'
 </script>
 
 <template>
-  <RouterView />
+  <div class="app-shell">
+    <TopBar />
+  <div class="layout">
+    <aside class="left-column">
+      <SubjectPanel />
+    </aside>
+    <main class="right-column">
+      <RouterView />
+    </main>
+  </div>
+  </div>
 </template>
 
 <style>
+.app-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100vh;
+}
 
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  min-height: 0;
+}
+
+.left-column,
+.right-column {
+  min-width: 0;
+  min-height: 0;
+}
 </style>
 
-*/Hej, här är ett test*/
