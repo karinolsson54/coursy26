@@ -15,8 +15,9 @@ function StaticData() {
       en: loadJSON("course_names_en.json"),
       sv: loadJSON("course_names_sv.json")
     },
-    classificationsProfiles_en: loadJSON("classifications-profiles_en.json")
-  };
+    classificationsProfiles_en: loadJSON("classifications-profiles_en.json"),
+    subjects_sv: loadJSON("general_subject.json")
+  }; 
 
   this.programs = this.buildPrograms();
 }
@@ -98,24 +99,64 @@ var allPrograms = [];
 StaticData.prototype.buildPrograms = function () {
   const programs = {};
   const courses = this.studyData.courses;
-
+  
   for (const courseCode in courses) {
+    if (!courses[courseCode]) continue;
     const course = courses[courseCode];
+    const subjects = [];
+    for (const classification of course.classifications || []) {
+        const subjectName = classification.replace(/\s+[A-Z]\d[A-Z]$/, "");
+        const mappedSubjects = this.studyData.subjects_sv[subjectName] || [];
 
-    for (const p of course.in_programs || []) {
-      if (!programs[p.program]) {
-        programs[p.program] = { code: p.program, courses: [] };
+        for (const subject of mappedSubjects) {
+          subjects.push(subject);
+        }
       }
 
-      programs[p.program].courses.push({
-        code: courseCode,
-        credits: course.credits,
-        classifications: course.classifications || []
-      });
+    for (const p of course.in_programs || []) {
+      if (p["semester-period"] && p["semester-period"].some(function (semesterPeriod) {
+      return semesterPeriod.semester < 7;
+      })) {
+        if (!programs[p.program]) {
+          programs[p.program] = { code: p.program, courses: [] };
+        }
+
+        programs[p.program].courses.push({
+          code: courseCode,
+          credits: course.credits,
+          classifications: course.classifications || [],
+          subjects: subjects
+        });
+      }
     }
+
   }
   this.allPrograms = Object.values(programs);
   return programs;
 };
 
+StaticData.prototype.subjectDistribution = function (programCode) {
+  const program = this.programs[programCode];
+  if (!program) return {};
+
+  const creditsPerSubject = {};
+
+  for (const course of program.courses) {
+    if (!course.subjects.length) continue;
+    
+    const creditsDivider = course.credits / course.subjects.length;
+    for (const subject of course.subjects) {
+      creditsPerSubject[subject] = (creditsPerSubject[subject] || 0) + creditsDivider;
+    }
+  }
+  const distribution = {};
+  for (const subject in creditsPerSubject) {
+    const credits = creditsPerSubject[subject];
+    distribution[subject] = credits / 180;
+    if (!creditsPerSubject[subject]) {
+      creditsPerSubject[subject] = 0;
+    }
+  }
+  return distribution;
+};
 export { StaticData };
