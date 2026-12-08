@@ -136,4 +136,28 @@ StaticData.prototype.buildPrograms = function () {
   return programs;
 };
 
+StaticData.prototype.subjectDistribution = function (programCode) {
+  const program = this.programs[programCode];
+  if (!program) return {};
+
+  const creditsPerSubject = {};
+
+  for (const course of program.courses) {
+    if (!course.subjects.length) continue;
+    
+    const creditsDivider = course.credits / course.subjects.length;
+    for (const subject of course.subjects) {
+      creditsPerSubject[subject] = (creditsPerSubject[subject] || 0) + creditsDivider;
+    }
+  }
+  const distribution = {};
+  for (const subject in creditsPerSubject) {
+    const credits = creditsPerSubject[subject];
+    distribution[subject] = credits / 180;
+    if (!creditsPerSubject[subject]) {
+      creditsPerSubject[subject] = 0;
+    }
+  }
+  return distribution;
+};
 export { StaticData };
