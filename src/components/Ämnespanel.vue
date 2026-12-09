@@ -6,7 +6,9 @@
         :key="category"
         type="button"
         class="subject-button"
+        :class="{ selected: selectedSubjects.includes(category) }"
         :style="{ backgroundColor: categoryColors[category] }"
+        @click="toggleSubject(category)"
       >
         {{ category }}
       </button>
@@ -14,17 +16,23 @@
     
     </section>
 
+    <!-- Räknar procenten för varje ämne -->
     <section class="percentage">
         Procent
+        <p v-for="(share, subject) in distribution" :key="subject">
+          {{ subject }}: {{ Math.round(share * 100) }}%
+        </p>
     </section>
 
+
     <section class="MyBarSection">
-        <MinStapel />
+        <MinStapel :distribution="distribution" :colors="categoryColors" />
     </section>
   </div>
 </template>
 
 <script setup>
+import { ref, computed } from 'vue'
 import MinStapel from '@/components/MinStapel.vue'
 import generalSubjects from '../../server/data/General_subject.json'
 
@@ -40,6 +48,33 @@ const categoryColors = {
   Miljö: '#657268',
   IT: '#476066'
 }
+
+
+/*Sparar valda ämnen i en array*/
+const selectedSubjects = ref([])
+
+
+/*Klick: lägger till eller tar bort ämnet från arrayen beroende på om det redan finns där*/
+function toggleSubject(category) {
+  if (selectedSubjects.value.includes(category)) {
+    selectedSubjects.value = selectedSubjects.value.filter(
+      (subject) => subject !== category
+    )
+  } else {
+    selectedSubjects.value = [...selectedSubjects.value, category]
+  }
+}
+
+
+/* Fördelning i andel (0–1) av valda ämnen */
+const distribution = computed(() => {
+  const n = selectedSubjects.value.length
+  const result = {}
+  for (const subject of selectedSubjects.value) {
+    result[subject] = 1 / n
+  }
+  return result
+})
 </script>
 
 <style>
@@ -72,6 +107,10 @@ const categoryColors = {
   padding: 1.5rem;
 }
 
+.subject-button.selected {
+  outline: 3px solid black;
+  font-weight: bold;
+}
 .subject-button {
   width: 100%;
   display: grid;
