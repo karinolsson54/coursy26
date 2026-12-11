@@ -125,7 +125,8 @@ StaticData.prototype.buildPrograms = function () {
           code: courseCode,
           credits: course.credits,
           classifications: course.classifications || [],
-          subjects: subjects
+          subjects: subjects,
+          mandatory: p.mandatory
         });
       }
     }
@@ -141,10 +142,16 @@ StaticData.prototype.subjectDistribution = function (programCode) {
 
   const creditsPerSubject = {};
   let totalCredits = 0;
+  let optionalCredits = 0;
 
   for (const course of program.courses) {
     totalCredits += course.credits;
     if (!course.subjects.length) continue;
+
+    if (course.mandatory === false) {
+      optionalCredits += course.credits;
+      continue;
+    }
     
     const creditsDivider = course.credits / course.subjects.length;
     for (const subject of course.subjects) {
