@@ -140,8 +140,10 @@ StaticData.prototype.subjectDistribution = function (programCode) {
   if (!program) return {};
 
   const creditsPerSubject = {};
+  let totalCredits = 0;
 
   for (const course of program.courses) {
+    totalCredits += course.credits;
     if (!course.subjects.length) continue;
     
     const creditsDivider = course.credits / course.subjects.length;
@@ -152,7 +154,7 @@ StaticData.prototype.subjectDistribution = function (programCode) {
   const distribution = {};
   for (const subject in creditsPerSubject) {
     const credits = creditsPerSubject[subject];
-    distribution[subject] = credits / 180;
+    distribution[subject] = credits / totalCredits;
     if (!creditsPerSubject[subject]) {
       creditsPerSubject[subject] = 0;
     }
