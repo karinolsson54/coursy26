@@ -146,12 +146,13 @@ StaticData.prototype.subjectDistribution = function (programCode) {
 
   for (const course of program.courses) {
     totalCredits += course.credits;
-    if (!course.subjects.length) continue;
 
+    //Handle optional courses to not include in the subject distribution
     if (course.mandatory === false) {
-      optionalCredits += course.credits;
+      creditsPerSubject["Optional"] = (creditsPerSubject["Optional"] || 0) + course.credits;
       continue;
     }
+    if (!course.subjects.length) continue;
     
     const creditsDivider = course.credits / course.subjects.length;
     for (const subject of course.subjects) {
