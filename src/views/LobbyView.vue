@@ -1,5 +1,9 @@
 <template>
-
+  <main class="lobby">
+    <h1>Lobby</h1>
+    <p>Rums-ID: {{ roomId }}</p>
+    <p v-if="errorMessage" role="alert">{{ errorMessage }}</p>
+  </main>
 </template>
 
 <script>
@@ -10,22 +14,22 @@ export default {
   name: 'LobbyView',
   data: function () {
     return {
-
+      roomId: "",
+      errorMessage: ""
     }
   },
-  created: function () {/*
-    this.pollId = this.$route.params.id;
-    socket.on( "uiLabels", labels => this.uiLabels = labels );
-    socket.on( "participantsUpdate", p => this.participants = p );
-    socket.on( "startPoll", () => this.$router.push("/poll/" + this.pollId) );
-    socket.emit( "joinPoll", this.pollId );
-    socket.emit( "getUILabels", this.lang );*/
+  created: function () {
+    this.roomId = this.$route.params.id;
+    socket.on("roomJoinError", this.handleRoomJoinError);
+    socket.emit("joinRoom", this.roomId);
   },
-  methods: {/*
-    participateInPoll: function () {
-      socket.emit( "participateInPoll", {pollId: this.pollId, name: this.userName} )
-      this.joined = true;
-    }*/
+  beforeUnmount: function () {
+    socket.off("roomJoinError", this.handleRoomJoinError);
+  },
+  methods: {
+    handleRoomJoinError: function (message) {
+      this.errorMessage = message;
+    }
   }
 }
 </script>

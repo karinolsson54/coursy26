@@ -1,7 +1,7 @@
 <template>
   <!-- <div>
     Poll link: 
-    <input type="text" v-model="pollId">
+    <input type="text" v-model="roomId">
     <button v-on:click="createPoll">
       Create poll
     </button>
@@ -31,11 +31,19 @@
     <button v-on:click="runQuestion">
       Run question
     </button>
-    <router-link v-bind:to="'/result/' + pollId">Check result</router-link>
+    <router-link v-bind:to="'/result/' + roomId">Check result</router-link>
     Data: {{ pollData }}
   </div>-->
 
-  
+  <main class="create-room">
+    <h1>Skapa rum</h1>
+    <button type="button" @click="generateRoomCode">
+      Skapa rum
+    </button>
+    <p v-if="roomId" class="room-code" aria-live="polite">
+      Rumskod: {{ roomId }}
+    </p>
+  </main>
 </template>
 
 <script>
@@ -47,18 +55,18 @@ export default {
   data: function () {
     return {
       lang: localStorage.getItem("lang") || "en",
-      pollId: "",
+      roomId: "",
       question: "",
       answers: ["", ""],
       questionNumber: 0,
-      pollData: {},
+      roomData: {},
       uiLabels: {},
     }
   },
   created: function () {
     socket.on( "uiLabels", labels => this.uiLabels = labels );
-    socket.on( "pollData", data => this.pollData = data );
-    socket.on( "participantsUpdate", p => this.pollData.participants = p );
+    socket.on( "roomData", data => this.roomData = data );
+    socket.on( "participantsUpdate", p => this.roomData.participants = p );
     socket.on( "randomCourseQuestion", question => {
       this.question = question.q;
       this.answers = question.a;
@@ -67,15 +75,20 @@ export default {
     socket.emit( "getUILabels", this.lang );
   },
   methods: {
-    createPoll: function () {
-      socket.emit("createPoll", {pollId: this.pollId, lang: this.lang })
-      socket.emit("joinPoll", this.pollId);
+    generateRoomCode: function () {
+      const digits = String(Math.floor(Math.random() * 1000000)).padStart(6, "0");
+      this.roomId = digits.slice(0, 3) + "-" + digits.slice(3);
+      this.createRoom();
+    },
+    createRoom: function () {
+      socket.emit("createRoom", {roomId: this.roomId, lang: this.lang })
+      socket.emit("joinRoom", this.roomId);
     },
     startPoll: function () {
-      socket.emit("startPoll", this.pollId)
+      socket.emit("startPoll", this.roomId)
     },
     addQuestion: function () {
-      socket.emit("addQuestion", {pollId: this.pollId, q: this.question, a: this.answers } )
+      socket.emit("addQuestion", {pollId: this.roomId, q: this.question, a: this.answers } )
     },
     getRandomCourseQuestion: function () {
       socket.emit("getRandomCourseQuestion", this.lang);
@@ -84,8 +97,24 @@ export default {
       this.answers.push("");
     },
     runQuestion: function () {
-      socket.emit("runQuestion", {pollId: this.pollId, questionNumber: this.questionNumber})
+      socket.emit("runQuestion", {pollId: this.roomId, questionNumber: this.questionNumber})
     }
   }
 }
 </script>
+
+<style scoped>
+.create-view {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.room-code {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+</style>

@@ -8,9 +8,9 @@ function sockets(io, socket, data, staticData) {
     socket.emit('randomCourseQuestion', staticData.getRandomCourseQuestion(lang));
   });
 
-  socket.on('createPoll', function(d) {
-    data.createPoll(d.pollId, d.lang)
-    socket.emit('pollData', data.getPoll(d.pollId));
+  socket.on('createRoom', function(d) {
+    data.createRoom(d.roomId, d.lang)
+    socket.emit('roomData', data.getRoom(d.roomId));
   });
 
   socket.on('addQuestion', function(d) {
@@ -18,14 +18,21 @@ function sockets(io, socket, data, staticData) {
     socket.emit('questionUpdate', data.activateQuestion(d.pollId));
   });
 
-  socket.on('joinPoll', function(pollId) {
-    socket.join(pollId);
-    socket.emit('questionUpdate', data.activateQuestion(pollId))
-    socket.emit('submittedAnswersUpdate', data.getSubmittedAnswers(pollId));
-  });
+  function joinRoom(roomId) {
+    if (!data.roomExists(roomId)) {
+      socket.emit('roomJoinError', 'Det finns inget rum med det rums-ID:t.');
+      return;
+    }
+
+    socket.join(roomId);
+    socket.emit('questionUpdate', data.activateQuestion(roomId))
+    socket.emit('submittedAnswersUpdate', data.getSubmittedAnswers(roomId));
+  }
+  socket.on('joinRoom', joinRoom);
+  socket.on('joinPoll', joinRoom);
 
   socket.on('participateInPoll', function(d) {
-    data.participateInPoll(d.pollId, d.name);
+    data.participateInRoom(d.pollId, d.name);
     io.to(d.pollId).emit('participantsUpdate', data.getParticipants(d.pollId));
   });
   socket.on('startPoll', function(pollId) {

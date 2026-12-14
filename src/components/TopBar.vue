@@ -5,7 +5,7 @@
     </section>
     <section class="room-controls">
     <button class="CreateRoom" @click="router.push({ name: 'CreateView' })">Skapa rum</button>
-    <input class="JoinRoom" type="text" v-model="roomId" placeholder="Ange rum-id">
+    <input class="JoinRoom" type="text" v-model="roomId" placeholder="Ange rums-ID" @keyup.enter="joinRoom" />
      <button class="StartView" @click="router.push({ name: 'Start' })">Till start</button>
     </section>
   </header>
@@ -20,8 +20,13 @@ const router = useRouter()
 const roomId = ref('')
 
 function joinRoom() {
+    const id = roomId.value.trim()
+    if (!id) {
+        alert('Ange ett giltigt rums-ID.') /* Trim() tar bort ev. blanksteg i början och slutet */
+        return
+    }
     router.push({ name: 'LobbyView',
-        params: { roomId: roomId.value.trim() } /* Trim() tar bort ev. blanksteg i början och slutet */
+        params: { id } 
     })
 }
 </script>
