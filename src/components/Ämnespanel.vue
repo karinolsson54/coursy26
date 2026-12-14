@@ -36,17 +36,27 @@ import { ref, computed } from 'vue'
 import MinStapel from '@/components/MinStapel.vue'
 import generalSubjects from '../../server/data/General_subject.json'
 
-const subjectCategories = [...new Set(Object.values(generalSubjects).flat())]
+const subjectCategories = ['Biologi',
+  'Ekonomi',
+  'Fysik',
+  'IT',
+  'Kemi',
+  'Matematik',
+  'Miljö',
+  'Samhälle',
+  'Teknik',]
 
 const categoryColors = {
-  Matematik: '#562c29',
-  Ekonomi: '#ab5852',
-  Biologi: '#cb9979',
-  Kemi: '#eadaa0',
-  Samhälle: '#d69e49',
-  Fysik: '#838469',
-  Miljö: '#657268',
-  IT: '#476066'
+  Biologi:   '#7ed957',  // grön
+  Ekonomi:   '#ff7a7a',  // röd/korall
+  Fysik:     '#ffb347',  // orange
+  IT:        '#5ec8ff',  // ljusblå
+  Kemi:      '#ffe94d',  // gul
+  Matematik: '#ff8ad8',  // rosa/magenta
+  Miljö:     '#4fe0c0',  // turkos
+  Samhälle:  '#c8a2ff',  // lila
+  Teknik:    '#b08a5a',  // brun
+  Valbara kurser:  '#d0d0d0',  // neutral ljusgrå
 }
 
 /*Andlen av valda ämnen i distributionen, med färg baserat på kategorifärgerna*/
