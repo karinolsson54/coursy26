@@ -142,6 +142,7 @@ function toggleSubject(category) {
   background-color: rgb(153, 0, 0);
   color: white;
   border-radius: 6px;
+  cursor: pointer;
 }
 
 .subject-button.selected {
