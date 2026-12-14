@@ -49,32 +49,44 @@ const categoryColors = {
   IT: '#476066'
 }
 
+/*Andlen av valda ämnen i distributionen, med färg baserat på kategorifärgerna*/
+const distribution = ref({})
 
-/*Sparar valda ämnen i en array*/
-const selectedSubjects = ref([])
+/*Valda ämnen = nycklarna i distribtion, räknas automatiskt ut*/
+const selectedSubjects = computed(() => Object.keys(distribution.value))
 
 
-/*Klick: lägger till eller tar bort ämnet från arrayen beroende på om det redan finns där*/
+/* Klick: lägger till eller tar bort ämnet. De andra ämnena justeras proportionellt */
 function toggleSubject(category) {
-  if (selectedSubjects.value.includes(category)) {
-    selectedSubjects.value = selectedSubjects.value.filter(
-      (subject) => subject !== category
-    )
+  const current = distribution.value
+  const subjects = Object.keys(current)   // alla valda ämnen (plural)
+  const result = {}
+
+  if (category in current) {
+    // Ta bort ämnet
+    const removed = current[category]
+    const remaining = 1 - removed
+    for (const subject of subjects) {     // ett ämne i taget (singular)
+      if (subject === category) continue
+      // Skydd: om det borttagna ämnet hade allt, dela lika i stället
+      result[subject] = remaining > 0
+        ? current[subject] / remaining
+        : 1 / (subjects.length - 1)
+    }                                     // loopen slutar HÄR, efter result-raden
   } else {
-    selectedSubjects.value = [...selectedSubjects.value, category]
+    // Lägg till ämnet
+    const n = subjects.length
+    for (const subject of subjects) {
+      result[subject] = current[subject] * n / (n + 1)
+    }
+    result[category] = 1 / (n + 1)
   }
+
+  distribution.value = result
 }
 
 
-/* Fördelning i andel (0–1) av valda ämnen */
-const distribution = computed(() => {
-  const n = selectedSubjects.value.length
-  const result = {}
-  for (const subject of selectedSubjects.value) {
-    result[subject] = 1 / n
-  }
-  return result
-})
+
 </script>
 
 <style>
