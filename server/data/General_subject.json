@@ -3,7 +3,7 @@
   "Matematik (huvudområde vid SLU: Matematisk statistik)": ["Matematik"],
   "Finansiell matematik": ["Matematik", "Ekonomi"],
 
-    "Kemi": ["Kemi"],
+  "Kemi": ["Kemi"],
   "Farmaceutisk kemi": ["Kemi"],
   "Farmaceutisk vetenskap": ["Kemi", "Biologi"],
   "Läkemedelsutveckling": ["Kemi", "Biologi"],
@@ -15,7 +15,7 @@
   "Tillämpad bioteknik": ["Biologi", "Kemi"],
 
   "Fysik": ["Fysik"],
-  "Teknik": ["Fysik"],
+  "Teknik": ["Teknik"],
   "Kvantteknologi": ["Fysik"],
   "Elektroteknik": ["Fysik"],
   "Biofysik": ["Fysik", "Biologi"],
@@ -47,7 +47,7 @@
   "Industriell teknik": ["Ekonomi"],
   "Ekonomisk historia": ["Ekonomi", "Samhälle"],
 
-  "System i teknik och samhälle": ["Samhälle"],
+  "System i teknik och samhälle": ["Samhälle", "Teknik"],
   "Geografi": ["Samhälle"],
   "Samhällsgeografi": ["Samhälle"],
   "Idéhistoria": ["Samhälle"],
