@@ -1,24 +1,24 @@
 import { StaticData } from "./StaticData.js";
 
 const data = new StaticData();
-const code = "TTF2Y";
-const program = data.programs[code];
+const programCode = "TMV2Y";
 
-const dist = data.subjectDistribution(code);
-const sum = Object.values(dist).reduce((a, b) => a + b, 0);
+function showProgramDistribution(code) {
+  const program = data.programs[code];
+  if (!program) {
+    console.error(`Hittar inget program med koden ${code}.`);
+    return;
+  }
 
-const codes = program.courses.map(c => c.code);
-const duplicateCodes = [...new Set(codes.filter((c, i) => codes.indexOf(c) !== i))];
-const totalCredits = program.courses.reduce((a, c) => a + Number(c.credits), 0);
-const noSubjectsCredits = program.courses
-  .filter(c => c.mandatory !== false && !c.subjects.length)
-  .reduce((a, c) => a + Number(c.credits), 0);
+  const programName = data.studyData.programNames.sv[code]?.[0] || code;
+  const distribution = data.subjectDistribution(code);
+  const rows = Object.entries(distribution).map(([subject, share]) => ({
+    ämne: subject,
+    procent: `${(share * 100).toFixed(2)}%`
+  }));
 
-console.log({
-  sum,
-  courseCount: program.courses.length,
-  totalCredits,
-  noSubjectsCredits,
-  duplicateCodes,
-});
-console.log(dist);
+  console.log(`Ämnesfördelning för ${programName} (${code})`);
+  console.table(rows);
+}
+
+showProgramDistribution(programCode);
