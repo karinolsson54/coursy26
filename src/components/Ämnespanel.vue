@@ -26,8 +26,7 @@
 
 
     <section class="MyBarSection">
-        <MinStapel :distribution="distribution" :colors="categoryColors" />
-    </section>
+    <MinStapel v-model:distribution="distribution" :colors="categoryColors" />    </section>
   </div>
 </template>
 
@@ -56,7 +55,7 @@ const categoryColors = {
   Miljö:     '#4fe0c0',  // turkos
   Samhälle:  '#c8a2ff',  // lila
   Teknik:    '#b08a5a',  // brun
-  Valbara kurser:  '#d0d0d0',  // neutral ljusgrå
+  Optional:  '#d0d0d0',  // neutral ljusgrå
 }
 
 /*Andlen av valda ämnen i distributionen, med färg baserat på kategorifärgerna*/

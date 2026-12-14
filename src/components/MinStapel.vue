@@ -18,23 +18,68 @@
        <div
         v-if="index < Object.keys(distribution).length - 1"
         class="handle"
+        @mousedown="dragMouseDown(index, $event)"
        ></div>
       </div>
     </div>
   </template>
 
-/*Andel per ämne i distributionen, med färg baserat på kategorifärgerna*/
 <script setup>
-defineProps({
-    distribution: {
-        type: Object,
-        default: () => ({})
-    },
-    colors: {
-        type: Object,
-        default: () => ({})
+/*Andel per ämne i distributionen, med färg baserat på kategorifärgerna*/
+
+  const props = defineProps({
+      distribution: {
+          type: Object,
+          default: () => ({})
+      },
+      colors: {
+          type: Object,
+          default: () => ({})
+      }
+  })
+  const emit = defineEmits(['update:distribution'])
+
+  var pos2 = 0, pos4 = 0;
+  var dragIndex = 0, barHeight = 0;
+
+  function dragMouseDown(index, e) {
+    e = e || window.event;
+    e.preventDefault();
+    dragIndex = index;
+    barHeight = e.target.closest('.MyBar').getBoundingClientRect().height;
+    // get the mouse cursor position at startup:
+    pos4 = e.clientY;
+    document.onmouseup = closeDragElement;
+    // call a function whenever the cursor moves:
+    document.onmousemove = elementDrag;
+  }
+
+  function elementDrag(e) {
+    e = e || window.event;
+    e.preventDefault();
+    // calculate the new cursor position:
+    pos2 = pos4 - e.clientY;
+    pos4 = e.clientY;
+    // flyttar andel mellan två grannsegment
+    const entries = Object.entries(props.distribution);
+    const [lowerName, lowerShare] = entries[dragIndex];
+    const [upperName, upperShare] = entries[dragIndex + 1];
+    const pairTotal = lowerShare + upperShare;
+    const newLower = Math.min(pairTotal - 0.01, Math.max(0.01, lowerShare + pos2 / barHeight));
+
+    emit('update:distribution', {
+      ...props.distribution,
+      [lowerName]: newLower,
+      [upperName]: pairTotal - newLower
+    });
     }
-})
+
+  function closeDragElement() {
+    /* stop moving when mouse button is released:*/
+    document.onmouseup = null;
+    document.onmousemove = null;
+  }
+
 
 </script>
 
@@ -61,9 +106,8 @@ margin:auto;
     display: grid;
     place-items: center;
     justify-content: center;
-    color: white;
+    color: black;
     font-size: 0.8rem;
-    transition: height 0.3s ease; /*mjuk animation*/
     position: relative
 }
 
