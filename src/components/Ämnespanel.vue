@@ -23,9 +23,12 @@
           {{ subject }}: {{ Math.round(share * 100) }}%
         </p>
     </section>
-
-
     <section class="MyBarSection">
+    <button class="clearButton"
+        type="button"
+        @click="clearSubjectsList()">
+        Rensa
+    </button>
     <MinStapel v-model:distribution="distribution" :colors="categoryColors" />    </section>
   </div>
 </template>
@@ -64,6 +67,9 @@ const distribution = ref({})
 /*Valda ämnen = nycklarna i distribtion, räknas automatiskt ut*/
 const selectedSubjects = computed(() => Object.keys(distribution.value))
 
+function clearSubjectsList() {
+  distribution.value={}
+}
 
 /* Klick: lägger till eller tar bort ämnet. De andra ämnena justeras proportionellt */
 function toggleSubject(category) {
@@ -126,6 +132,16 @@ function toggleSubject(category) {
 
 .MyBarSection {
   padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 0;
+}
+
+.clearButton {
+  background-color: rgb(153, 0, 0);
+  color: white;
+  border-radius: 6px;
 }
 
 .subject-button.selected {
