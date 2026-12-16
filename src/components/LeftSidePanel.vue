@@ -152,6 +152,7 @@ distribution.value = sorted
   color: white;
   border-radius: 6px;
   cursor: pointer;
+  height: 2rem;
 }
 
 .subject-button.selected {
