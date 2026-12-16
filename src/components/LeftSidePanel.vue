@@ -26,83 +26,102 @@
   </div>
 </template>
 
-<script setup>
-import { ref, computed } from 'vue'
+<script>
 import IndividualStack from '@/components/IndividualStack.vue'
-import generalSubjects from '../../server/data/General_subject.json'
 
-const emit = defineEmits(['distribution-changed'])
+export default {
+  name: 'LeftSidePanel',
+  components: {
+    IndividualStack
+  },
 
-const subjectCategories = ['Biologi',
-  'Ekonomi',
-  'Fysik',
-  'IT',
-  'Kemi',
-  'Matematik',
-  'Miljö',
-  'Samhälle',
-  'Teknik',]
+  emits: ['distribution-changed'],
 
-const categoryColors = {
-  Biologi:   '#7ed957',  // grön
-  Ekonomi:   '#ff7a7a',  // röd/korall
-  Fysik:     '#ffb347',  // orange
-  IT:        '#5ec8ff',  // ljusblå
-  Kemi:      '#ffe94d',  // gul
-  Matematik: '#ff8ad8',  // rosa/magenta
-  Miljö:     '#4fe0c0',  // turkos
-  Samhälle:  '#c8a2ff',  // lila
-  Teknik:    '#b08a5a',  // brun
-  Optional:  '#d0d0d0',  // neutral ljusgrå
-}
+  data: function () {
+    return {
+      subjectCategories: [
+        'Biologi',
+        'Ekonomi',
+        'Fysik',
+        'IT',
+        'Kemi',
+        'Matematik',
+        'Miljö',
+        'Samhälle',
+        'Teknik'
+      ],
 
-/*Andlen av valda ämnen i distributionen, med färg baserat på kategorifärgerna*/
-const distribution = ref({})
+      categoryColors: {
+        Biologi: '#7ed957',
+        Ekonomi: '#ff7a7a',
+        Fysik: '#ffb347',
+        IT: '#5ec8ff',
+        Kemi: '#ffe94d',
+        Matematik: '#ff8ad8',
+        Miljö: '#4fe0c0',
+        Samhälle: '#c8a2ff',
+        Teknik: '#b08a5a',
+        Optional: '#d0d0d0'
+      },
 
-/*Valda ämnen = nycklarna i distribtion, räknas automatiskt ut*/
-const selectedSubjects = computed(() => Object.keys(distribution.value))
-
-function clearSubjectsList() {
-  distribution.value={}
-}
-
-/* Klick: lägger till eller tar bort ämnet. De andra ämnena justeras proportionellt */
-function toggleSubject(category) {
-  const current = distribution.value
-  const subjects = Object.keys(current)   // alla valda ämnen (plural)
-  const result = {}
-
-
-  if (category in current) {
-    // Ta bort ämnet
-    const removed = current[category]
-    const remaining = 1 - removed
-    for (const subject of subjects) {     // ett ämne i taget (singular)
-      if (subject === category) continue
-      // Skydd: om det borttagna ämnet hade allt, dela lika i stället
-      result[subject] = remaining > 0
-        ? current[subject] / remaining
-        : 1 / (subjects.length - 1)
-    }                                     // loopen slutar HÄR, efter result-raden
-  } else {
-    // Lägg till ämnet
-    const n = subjects.length
-    for (const subject of subjects) {
-      result[subject] = current[subject] * n / (n + 1)
+      distribution: {}
     }
-    result[category] = 1 / (n + 1)
+  },
+
+  computed: {
+    selectedSubjects: function () {
+      return Object.keys(this.distribution)
+    }
+  },
+
+  watch: {
+    distribution: {
+      deep: true,
+      handler: function (newDistribution) {
+        this.$emit('distribution-changed', Object.assign({}, newDistribution))
+      }
+    }
+  },
+
+  methods: {
+    clearSubjectsList: function () {
+      this.distribution = {}
+    },
+
+    toggleSubject: function (category) {
+      const current = this.distribution
+      const subjects = Object.keys(current)
+      const result = {}
+
+      if (category in current) {
+        const removed = current[category]
+        const remaining = 1 - removed
+        for (const subject of subjects) {
+          if (subject === category) continue
+          result[subject] = remaining > 0
+            ? current[subject] / remaining
+            : 1 / (subjects.length - 1)
+        }
+      } else {
+        const numberOfSubjects = subjects.length
+        for (const subject of subjects) {
+          result[subject] = current[subject] * numberOfSubjects / (numberOfSubjects + 1)
+        }
+        result[category] = 1 / (numberOfSubjects + 1)
+      }
+
+      const sortedKeys = Object.keys(result).sort(function (a, b) {
+        return a.localeCompare(b, 'sv')
+      })
+      const sortedDistribution = {}
+
+      for (const key of sortedKeys) {
+        sortedDistribution[key] = result[key]
+      }
+      this.distribution = sortedDistribution
+    }
   }
-
-const sortedKeys = Object.keys(result).sort((a, b) => a.localeCompare(b, 'sv'));
-const sorted = {}
-
-for (const key of sortedKeys) {
-  sorted[key] = result[key]
 }
-distribution.value = sorted
-emit('distribution-changed', distribution.value)
-}
-
 </script>
 
 <style>
