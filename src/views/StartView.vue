@@ -123,7 +123,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 5rem;
-  padding: 3.5rem;
+  padding: 5.25rem 3.5rem 2.5rem;
 }
 
 
