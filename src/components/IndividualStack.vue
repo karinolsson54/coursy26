@@ -12,7 +12,7 @@
         :style="{ height: share * 100 + '%', backgroundColor: colors[subject] }"
         :title="subject + ': ' + Math.round(share * 100) + '%'"
       >
-        {{ subject }}
+        {{ subject }} {{ Math.round(share * 100) }}%
 
       <!-- Handtag i överkanten, men inte på den överste biten-->
        <div

@@ -16,13 +16,6 @@
     
     </section>
 
-    <!-- Räknar procenten för varje ämne -->
-    <section class="percentage">
-        Procent
-        <p v-for="(share, subject) in distribution" :key="subject">
-          {{ subject }}: {{ Math.round(share * 100) }}%
-        </p>
-    </section>
     <section class="MyBarSection">
     <button class="clearButton"
         type="button"
@@ -116,7 +109,7 @@ distribution.value = sorted
 <style>
 .subject-panel {
   display: grid;
-  grid-template-columns: 2fr 1fr 3fr;
+  grid-template-columns: 1fr 1fr;
   grid-template-rows: minmax(0, 1fr);
   gap: 1rem;
   height: 100%;
@@ -132,7 +125,7 @@ distribution.value = sorted
   min-height: 0;
   overflow-y: auto;
   
-  padding: 1rem;
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
@@ -157,10 +150,10 @@ distribution.value = sorted
 
 .subject-button.selected {
   outline: 3px solid black;
-  font-weight: bold;
 }
 .subject-button {
-  width: 100%;
+  font-weight: bold;
+  width: 70%;
   display: grid;
   min-height: 3rem;
   box-sizing: border-box;
@@ -170,9 +163,10 @@ distribution.value = sorted
   align-items: center;
   gap: 0.75rem;
   padding: 0.75rem;
-  text-align: left;
+  text-align: center;
   cursor: pointer;
   border-radius: 4px;
+  flex: 1;
 }
 
 .rectangle-choosing {
