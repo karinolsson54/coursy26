@@ -77,6 +77,7 @@ function toggleSubject(category) {
   const subjects = Object.keys(current)   // alla valda ämnen (plural)
   const result = {}
 
+
   if (category in current) {
     // Ta bort ämnet
     const removed = current[category]
@@ -97,9 +98,16 @@ function toggleSubject(category) {
     result[category] = 1 / (n + 1)
   }
 
-  distribution.value = result
-}
+const sortedKeys = Object.keys(result).sort((b, a) => a.localeCompare(b, 'sv'));
+const sorted = {}
 
+for (const key of sortedKeys) {
+
+sorted[key] = result[key]
+distribution.value = sorted
+
+}
+}
 
 
 </script>
