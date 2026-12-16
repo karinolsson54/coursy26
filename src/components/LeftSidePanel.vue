@@ -152,9 +152,10 @@ distribution.value = sorted
   color: white;
   border-radius: 6px;
   cursor: pointer;
-  padding: 0.5rem 1rem;
+  height: 2rem;          /* kollegans rad, tillbaka */
+  padding: 0 1rem;       /* var 0.5rem 1rem: ingen vertikal padding, annars ryms inte texten */
   font-size: 1.3rem;
-  font-weight: bold;  
+  font-weight: bold;
 }
 
 .subject-button.selected {
