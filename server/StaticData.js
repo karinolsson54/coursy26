@@ -141,32 +141,101 @@ StaticData.prototype.subjectDistribution = function (programCode) {
   if (!program) return {};
 
   const creditsPerSubject = {};
-  let totalCredits = 0;
-  let optionalCredits = 0;
+  let mandatoryCredits = 0;
 
   for (const course of program.courses) {
-    totalCredits += course.credits;
+    if (course.mandatory === false) continue;
 
-    //Handle optional courses to not include in the subject distribution
-    if (course.mandatory === false) {
-      creditsPerSubject["Optional"] = (creditsPerSubject["Optional"] || 0) + course.credits;
-      continue;
-    }
-    if (!course.subjects.length) continue;
-    
-    const creditsDivider = course.credits / course.subjects.length;
-    for (const subject of course.subjects) {
-      creditsPerSubject[subject] = (creditsPerSubject[subject] || 0) + creditsDivider;
+    const credits = Number(course.credits);
+    mandatoryCredits += credits;
+
+    const subjects = [...new Set(course.subjects)];
+
+    const creditsPerSubjectShare = credits / subjects.length;
+    for (const subject of subjects) {
+      creditsPerSubject[subject] = (creditsPerSubject[subject] || 0) + creditsPerSubjectShare;
     }
   }
+
+  const optionalCredits = 180 - mandatoryCredits;
+  creditsPerSubject.Optional = optionalCredits;
+
   const distribution = {};
   for (const subject in creditsPerSubject) {
-    const credits = creditsPerSubject[subject];
-    distribution[subject] = credits / totalCredits;
-    if (!creditsPerSubject[subject]) {
-      creditsPerSubject[subject] = 0;
-    }
+    distribution[subject] = creditsPerSubject[subject] / 180;
   }
   return distribution;
 };
+
+StaticData.prototype.getTopProgramMatches = function (userDistribution) {
+  function normalize(distribution) {
+    if (!distribution || typeof distribution !== "object") {return null;}
+
+  const normalized = {};
+  let total = 0;
+
+  for (const subject in distribution) {
+    const share = distribution[subject];
+
+    if (subject !== "Optional" && Number.isFinite(share) && share >= 0) {
+      normalized[subject] = share;
+      total += share;
+    }
+  }
+
+  if (total === 0) {
+    return null;
+  }
+
+  for (const subject in normalized) {
+    normalized[subject] = normalized[subject] / total;
+  }
+
+  return normalized;
+}
+
+const user = normalize(userDistribution);
+
+if (!user) {
+  return [];
+}
+
+const matches = [];
+const programs = Object.values(this.programs);
+
+for (const program of programs) {
+  const programDistribution = this.subjectDistribution(program.code);
+  const normalizedProgram = normalize(programDistribution);
+
+  if (!normalizedProgram) {
+    continue;
+  }
+
+  const allSubjects = new Set([...Object.keys(user), ...Object.keys(normalizedProgram)]);
+
+  let distance = 0;
+
+  for (const subject of allSubjects) {
+    const userShare = user[subject] || 0;
+    const programShare = normalizedProgram[subject] || 0;
+    distance += Math.abs(userShare - programShare);
+  }
+
+  const programName = this.studyData.programNames.sv[program.code]?.[0] || program.code;
+
+  matches.push({
+    programCode: program.code,
+    programName: programName,
+    score: Math.max(0, 1 - distance / 2),
+    distribution: normalizedProgram
+  });
+}
+
+matches.sort(function (a, b) {
+  return b.score - a.score;
+});
+
+return matches.slice(0, 3);
+}
+
 export { StaticData };
