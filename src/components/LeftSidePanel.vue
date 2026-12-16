@@ -146,12 +146,13 @@ emit('distribution-changed', distribution.value)
   cursor: pointer;
   height: 2rem; 
   padding: 0 1rem; 
-  font-weight: bold;
+  font-weight: 600;
   font-size: 1.2rem;
 }
 
 .subject-button.selected {
   outline: 3px solid black;
+  font-weight: 600;
 }
 .subject-button {
   font-weight: bold;

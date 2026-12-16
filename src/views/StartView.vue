@@ -91,10 +91,6 @@
   display: grid;
 }
 
-
-
-
-
 .rectangle {
   min-width: 0;
   background-color: rgb(230, 230, 230);
@@ -102,7 +98,6 @@
   color: black;
   display: grid;
   place-items: center;
-  
 }
 
 /*
@@ -114,10 +109,6 @@
   grid-template-rows: repeat(4, minmax(0, 1fr));
   background-color: #f5e492;
 }*/
-
-
-
-
 
 .right-rectangles {
   display: grid;

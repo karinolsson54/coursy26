@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="sv" class="sv-no-js sv-template-sida-minimal">
+<head>
+   <meta charset="UTF-8">
+   <script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">(function(c){c.add('sv-js');c.remove('sv-no-js');})(document.documentElement.classList)</script>
+   <title>404 – Uppsala universitet</title>
+   <meta name="robots" content="noindex, nofollow">
+   <link rel="preload" href="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/jquery.js" as="script">
+   <link rel="preload" href="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/envision/envision.js" as="script">
+   <link rel="preload" href="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/utils.js" as="script">
+   <link rel="preload" href="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/portlets.js" as="script">
+   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no">
+   <meta name="dcterms.identifier" content="https://www.uu.se">
+   <meta name="dcterms.language" content="sv">
+   <meta name="dcterms.format" content="text/html">
+   <meta name="dcterms.type" content="text">
+   <link rel="stylesheet" type="text/css" href="/2.4c73ddc2178d03ec3374a31/1796879487709/sitevision-responsive-grids.css">
+   
+      <link rel="stylesheet" type="text/css" href="/2.4c73ddc2178d03ec3374a31/auto/1797236079422/SiteVision.css">
+      <link rel="stylesheet" type="text/css" href="/2.4c73ddc2178d03ec3374a31/791/74/print/SiteVision.css">
+   <link rel="stylesheet" type="text/css" href="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/css/portlets.css">
+   <link rel="stylesheet" type="text/css" href="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/envision/envision.css">
+
+      <link rel="stylesheet" type="text/css" href="/2.4c73ddc2178d03ec3374a31/91.3e29021f19ab364c5bb2921a/1796879539773/0/sv-template-asset.css">
+         <link rel="stylesheet" type="text/css" href="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.53e82b881a0867789ba1d046/1789459813759/webapp-assets.css">
+      <link rel="stylesheet" type="text/css" href="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.5b9958ac1a22d4b4bdcd69e/1796294448614/webapp-assets.css">
+      <link rel="stylesheet" type="text/css" href="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.b6efeda19d72469b8d11b44/1776099808956/webapp-assets.css">
+      <script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">!function(t,e){t=t||"docReady",e=e||window;var n=[],o=!1,c=!1;function d(){if(!o){o=!0;for(var t=0;t<n.length;t++)try{n[t].fn.call(window,n[t].ctx)}catch(t){console&&console.error(t)}n=[]}}function a(){"complete"===document.readyState&&d()}e[t]=function(t,e){if("function"!=typeof t)throw new TypeError("callback for docReady(fn) must be a function");o?setTimeout(function(){t(e)},1):(n.push({fn:t,ctx:e}),"complete"===document.readyState?setTimeout(d,1):c||(document.addEventListener?(document.addEventListener("DOMContentLoaded",d,!1),window.addEventListener("load",d,!1)):(document.attachEvent("onreadystatechange",a),window.attachEvent("onload",d)),c=!0))}}("svDocReady",window);</script>
+      <script src="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/jquery.js"></script>
+      <meta name="google-site-verification" content="ReQduT3Zc72iShj79BhV3L82rA-0NXO9p6WpXb4T-WM">
+   <style>
+  p {
+    max-width: 67ch !important;
+  }
+
+  .sv-text-portlet:has(#Sidfot),
+  [data-portlet-title="Sidfot"] {
+    border-top-color: #e5e5e5 !important;
+  }
+
+  #Sidfot + .sv-text-portlet-content p.uu-text,
+  [data-portlet-title="Sidfot"] p.uu-text {
+    font-size: 0.875rem;
+    max-width: 100% !important;
+    text-align: center;
+  }
+
+  #Sidfot + .sv-text-portlet-content p.uu-text + p.uu-text,
+  [data-portlet-title="Sidfot"] p.uu-text + p.uu-text {
+    margin-top: -0.75rem;
+  }
+
+  #Sidfot + .sv-text-portlet-content p.uu-text a,
+  [data-portlet-title="Sidfot"] p.uu-text a {
+    color: var(--bs-body-color);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    #Sidfot + .sv-text-portlet-content p.uu-text a:hover,
+    [data-portlet-title="Sidfot"] p.uu-text a:hover {
+      color: var(--color-link-hover-dark-mode);
+    }
+  }
+</style>
+
+   <script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">
+      window.sv = window.sv || {};
+      sv.UNSAFE_MAY_CHANGE_AT_ANY_GIVEN_TIME_webAppExternals = {};
+      sv.PageContext = {
+      pageId: '4.5d2bf5ad1791d0816f432b91',
+      siteId: '2.4c73ddc2178d03ec3374a31',
+      userIdentityId: '',
+      userIdentityReadTimeout: 0,
+      userLocale: 'sv',
+      dev: false,
+      csrfToken: 'sQtMDR6KPWpLVOnUdR411pW2XAQKZrs5',
+      html5: true,
+      useServerSideEvents: true,
+      nodeIsReadOnly: false
+      };
+   </script>
+      <script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">!function(){"use strict";var t,n={},e={},i={};function r(t){return n[t]=n[t]||{instances:[],modules:{},bundle:{}},n[t]}document.querySelector("html").classList.add("js");var s={registerBootstrapData:function(t,n,i,r,s){var a,o=e[t];o||(o=e[t]={}),(a=o[i])||(a=o[i]={}),a[n]={subComponents:r,options:s}},registerInitialState:function(t,n){i[t]=n},registerApp:function(n){var e=n.applicationId,i=r(e);if(t){var s={};s[e]=i,s[e].instances=[n],t.start(s)}else i.instances.push(n)},registerModule:function(t){r(t.applicationId).modules[t.path]=t},registerBundle:function(t){r(t.applicationId).bundle=t.bundle},getRegistry:function(){return n},setAppStarter:function(n){t=n},getBootstrapData:function(t){return e[t]},getInitialState:function(t){return i[t]}};window.AppRegistry=s}();</script>
+   <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="/apple-icon-114x114.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="/apple-icon-144x144.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="57x57" href="/apple-icon-57x57.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="/apple-icon-72x72.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png">
+   
+        <meta name="rek:pubdate" content="2021-05-17T06:49:46.000Z">
+        <meta name="rek:moddate" content="2026-09-15T21:08:14.000Z">
+        
+   
+            <script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">
+                window.__rekai = window.__rekai || {};
+                window.__rekai.nonce = '7a2926e0-f93b-11f1-9909-8709e9ba3ea9';
+                window.__rekai.appdata = {
+                    uuid: '56acd5b3',
+                    
+                    initSvAutoComplete: false,
+                    svAutoCompleteToTarget: false,
+                    svAutoCompleteQna: false,
+                    svAutoCompleteShowAllBtn: false,
+                    isDevEnvironment: false,
+                    consent: {
+                        hasRekaiConsent: false,
+                        hasAcceptedRekaiConsent: false,
+                        hasPendingUserConsents: false
+                    }
+                };
+            </script>
+            
+   <script src="https://static.rekai.se/56acd5b3.js" defer></script>
+   <meta property="og:image" content="https://www.uu.se/images/18.5be8bc7419873548673200/1754285818920/uu-logo-red-white-background.png">
+<meta property="og:url" content="https://www.uu.se/system/404">
+
+</head>
+<body class=" sv-responsive sv-theme-light-mode env-m-around--0">
+<div id="svid10_5d2bf5ad1791d0816f4246e" class="sv-layout"><div class="sv-custom-module sv-se-uu-uit-webb-webapp-collaboration-website-redirect sv-skip-spacer sv-template-portlet
+" id="svid12_b38f94418f7744b0cc37e03"><div id="SamarbetswebbOmdirigering"><!-- Samarbetswebb - Omdirigering --></div></div>
+<div class="sv-custom-module sv-se-uu-uit-webb-webapp-favicons sv-template-portlet
+" id="svid12_29a2bd841984f5e8cdd5ae4"><div id="Favikoner"><!-- Favikoner --></div>
+<script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerApp({applicationId:'se.uu.uit.webb.webapp-favicons|1.0.0',htmlElementId:'svid12_29a2bd841984f5e8cdd5ae4',route:'/',portletId:'12.29a2bd841984f5e8cdd5ae4',locale:'sv',defaultLocale:'en',webAppId:'se.uu.uit.webb.webapp-favicons',webAppVersion:'1.0.0',webAppAopId:'360.29a2bd841984f5e8cdd59d8',webAppImportTime:'1753866056840',requiredLibs:{}});</script></div>
+<div id="svid94_3e29021f19ab364c5bb29223"><header class="sv-vertical sv-layout layout-header sv-skip-spacer sv-template-layout" id="svid10_3e29021f19ab364c5bb29233"><div class="sv-custom-module sv-se-uu-uit-webb-webapp-target-group-navbar sv-skip-spacer sv-template-portlet
+" id="svid12_47485c5919b379183f154113"><div id="Malgruppsnavigation"><!-- Målgruppsnavigation --></div><div data-cid="12.47485c5919b379183f154113"><!--[--><nav class="target-group-navbar app-qa0jl2" aria-label="Målgruppsnavigation"><div class="container target-group-navbar-container app-qa0jl2"><ul class="target-group-navbar-list target-group-navbar-static app-qa0jl2"><!--[--><li class="app-qa0jl2"><a href="/" class="app-qa0jl2 target-group-nav-active-link">uu.se</a></li><li class="app-qa0jl2"><a href="/student" class="app-qa0jl2">Student</a></li><li class="app-qa0jl2"><a href="/medarbetare" class="app-qa0jl2">Medarbetare</a></li><li class="app-qa0jl2"><a href="/alumn" class="app-qa0jl2">Alumn</a></li><!--]--></ul> <button class="target-group-navbar-dropdown-toggle icon-position-right app-qa0jl2 icon-down">uu.se</button> <!--[-1--><!--]--></div></nav><!--]--></div><script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9" >AppRegistry.registerBootstrapData('12.47485c5919b379183f154113','12.47485c5919b379183f154113','AGNOSTIC_RENDERER');</script><script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerInitialState('12.47485c5919b379183f154113',{"targetGroupLinks":[{"uri":"/","label":"uu.se","active":true},{"uri":"/student","label":"Student","active":false},{"uri":"/medarbetare","label":"Medarbetare","active":false},{"uri":"/alumn","label":"Alumn","active":false}]});</script>
+<script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerApp({applicationId:'se.uu.uit.webb.webapp-target-group-navbar|1.11.0',htmlElementId:'svid12_47485c5919b379183f154113',route:'/',portletId:'12.47485c5919b379183f154113',locale:'sv',defaultLocale:'en',webAppId:'se.uu.uit.webb.webapp-target-group-navbar',webAppVersion:'1.11.0',webAppAopId:'360.53e82b881a0867789ba1d046',webAppImportTime:'1789459813759',requiredLibs:{}});</script></div>
+<div class="sv-vertical sv-layout sv-template-layout" id="svid10_3e29021f19ab364c5bb29245"><div class="sv-vertical sv-layout sv-skip-spacer sv-template-layout" id="svid93_3e29021f19ab364c5bb29246"><div class="sv-custom-module sv-marketplace-sitevision-cookie-consent sv-skip-spacer sv-template-portlet
+" id="svid12_79c6593f19fb84156ea68d58"><div id="Cookiebanner"><!-- Cookie-banner --></div>
+<script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerApp({applicationId:'marketplace.sitevision.cookie-consent|1.12.15',htmlElementId:'svid12_79c6593f19fb84156ea68d58',route:'/',portletId:'12.79c6593f19fb84156ea68d58',locale:'sv',defaultLocale:'en',webAppId:'marketplace.sitevision.cookie-consent',webAppVersion:'1.12.15',webAppAopId:'360.5b9958ac1a22d4b4bdcd69e',webAppImportTime:'1796294448614',requiredLibs:{"react":"18.3.1"},childComponentStateExtractionStrategy:'BY_ID'});</script></div>
+</div>
+</div>
+<div class="sv-vertical sv-layout container sv-template-layout" id="svid10_3e29021f19ab364c5bb2924d"><div class="sv-vertical sv-layout container sv-skip-spacer sv-template-layout" id="svid10_3e29021f19ab364c5bb2925b"><div class="sv-vertical sv-layout layout-header-central sv-skip-spacer sv-template-layout" id="svid10_3e29021f19ab364c5bb29299"><div class="sv-vertical sv-layout layout-header-logo sv-skip-spacer sv-template-layout" id="svid10_3e29021f19ab364c5bb29355"><div class="sv-vertical sv-layout sv-skip-spacer sv-template-layout" id="svid93_3e29021f19ab364c5bb2936f"><div class="sv-custom-module sv-marketplace-sitevision-picture aspect-ratio-1 col sv-skip-spacer sv-template-portlet
+" id="svid12_69a368361a0865e439a2f988"><div id="Logga"><!-- Logga --></div><figure class="env-m-around--0"><a class="env-link env-d--inline-block" href="/"><picture class="env-d--block env-mw--100"><source srcSet="/images/18.69a368361a0865e439a2d6da/1789461141019/uu-logo-white.svg 290w" width="290" height="290" media="(prefers-color-scheme: dark)" type="image/svg+xml"/><img src="/images/18.17dda5f1791cdbd287d9b55/1622452923523/uu-logo-red.svg" srcSet="/images/18.17dda5f1791cdbd287d9b55/1622452923523/uu-logo-red.svg 290w" sizes="auto, 100vw" loading="lazy" width="290" height="290" alt="Uppsala universitet" class="c264598"/></picture></a></figure></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<div class="sv-vertical sv-layout container sv-template-layout" id="svid10_3e29021f19ab364c5bb29375"><main class="sv-vertical sv-layout container sv-skip-spacer sv-template-layout" id="svid10_3e29021f19ab364c5bb29383"><div id="svid94_5d2bf5ad1791d0816f432b98" class="pagecontent sv-layout"><div id="Mittenspalt"><!-- Mittenspalt --></div><div class="sv-vertical sv-layout sv-skip-spacer c271133"  id="svid10_3e29021f19ab364c5bb293c5"><div class="sv-text-portlet sv-use-margins sv-skip-spacer c271994"  id="svid12_3e29021f19ab364c5bb293c6"><div id="Rubrik"><!-- Rubrik --></div><div class="sv-text-portlet-content"><h1 class="uu-heading" id="h-SidankundeintehittasPagenotfound404">Sidan kunde inte hittas / Page not found (404)</h1></div></div>
+<div class="sv-text-portlet sv-use-margins c261375"  id="svid12_3e29021f19ab364c5bb293c7"><div id="Innehallsv"><!-- Innehåll sv --></div><div class="sv-text-portlet-content"><p class="uu-text">Sidan du letade efter verkar inte finnas. Det kan bero på att du skrivit in en adress fel, att sidan du försökt nå är borttagen eller flyttad eller att klickat på en länk som inte fungerar.</p></div></div>
+<div class="sv-text-portlet sv-use-margins" lang="en" id="svid12_3e29021f19ab364c5bb293d5"><div id="Innehallen"><!-- Innehåll en --></div><div class="sv-text-portlet-content"><p class="uu-text">The page you’re looking for doesn’t seem to exist. This may be because you typed the address incorrectly, the page has been removed or moved, or you clicked a link that no longer works.</p></div></div>
+<div class="sv-custom-module sv-marketplace-sitevision-button c271132"  id="svid12_3e29021f19ab364c5bb293d7"><div id="Knappsv"><!-- Knapp sv --></div><div class="env-flex"><a class="env-button env-button--primary" href="/">Gå till Uppsala universitets startsida</a></div></div>
+<div class="sv-custom-module sv-marketplace-sitevision-button" lang="en" id="svid12_3e29021f19ab364c5bb293ed"><div id="Knappen"><!-- Knapp en --></div><div class="env-flex"><a class="env-button env-button--primary" href="/en">Go to Uppsala University’s home page</a></div></div>
+</div>
+<footer class="sv-vertical sv-layout c271134"  id="svid10_3e29021f19ab364c5bb29400"><div class="sv-text-portlet sv-use-margins sv-skip-spacer c264718"  id="svid12_3e29021f19ab364c5bb29401"><div id="Sidfot"><!-- Sidfot --></div><div class="sv-text-portlet-content"><p class="uu-text">© Uppsala universitet | Telefon: 018-471 00 00 | Box 256, 751 05 Uppsala</p><p class="uu-text">Organisationsnummer: 202100-2932 | Momsregistreringsnummer: SE202100293201 | PIC: 999985029 | <a href="/kontakt-och-organisation/registrator">Registrator</a><span> | </span><a href="/om-webbplatsen">Om webbplatsen</a><span> | </span><a href="/om-webbplatsen/om-kakor#h-Hanterakakor">Hantera kakor</a><span> | </span><a href="/om-uu/dataskyddspolicy">Dataskyddspolicy</a></p><p class="uu-text"><span>Sidansvarig: </span><a href="mailto:kommunikation@uu.se">kommunikation@uu.se</a></p></div></div>
+</footer>
+</div></main>
+</div>
+<div class="sv-vertical sv-layout sv-template-layout c150591"  id="svid10_3e29021f19ab364c5bb29387"><div class="sv-vertical sv-layout layout-footer-bg-img sv-skip-spacer sv-template-layout" id="svid10_3e29021f19ab364c5bb29396"></div>
+</div>
+</div><div class="sv-custom-module sv-marketplace-reakai-rekai-webapp sv-skip-spacer sv-template-portlet
+" id="svid12_3b87f6da19633e017b13658e"><div id="Rekai"><!-- Rek.ai --></div><div class="rekai-main" data-cid="d502e20c-0566-b13f-bea3-b1d16252f001">
+<script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">
+
+    window.__rekai = window.__rekai || {};
+    window.__rekai.appdata = window.__rekai.appdata || {};
+    window.__rekai.appdata.seed = '408450547s';
+    window.__rekai.appdata.viewclick = 'false';
+
+
+</script>
+
+
+    
+    <script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">
+    
+        window.rek_viewclick = false;
+        window.__rekai.addedby = 'sv-app';
+    </script>
+
+
+</div><script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerBootstrapData('12.3b87f6da19633e017b13658e','d502e20c-0566-b13f-bea3-b1d16252f001','main',[],undefined);</script><script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerInitialState('12.3b87f6da19633e017b13658e',{"renderData":{"appContext":{"portletNS":"12_3b87f6da19633e017b13658e","appNS":"rekai_12_3b87f6da19633e017b13658e","viewMode":true,"editMode":false,"appMode":"gather","currentURI":"/system/404"},"uuid":"56acd5b3","isProject":true,"seed":"408450547s","view":false,"rendertype":"list","filters":{"hits":"10","pagetype":"svpage","notpagetype":["svarticle"],"domain":[],"include":"all","includeSubtree":[],"includeSubtreeNodeId":null,"includeSubtreeNode":null,"includeLevel":"1","exclude":"none","excludeSubtree":[],"excludeSubtreeNodeId":null,"excludeSubtreeNode":null},"rendering":{"useHeader":null,"headerText":"Recommended","headerFontNode":"13.4c73ddc2178d03ec3374a5f","headerFontClass":"uu-text","headerFontHeadingLevel":0,"zebrastripes1":false,"zebrastripes2":false,"zebrastripes3":false,"zebraStripes1ColorNode":"35.4c73ddc2178d03ec3374a76","zebraStripes2ColorNode":"35.4c73ddc2178d03ec3374a76","zebraStripes3ColorNode":"35.4c73ddc2178d03ec3374a76","cols":"1","useImg":true,"fallbackImgNode":null,"fallbackImgURI":"","titleFontNode":"13.4c73ddc2178d03ec3374a5f","titleFontClass":"uu-text","titleFontHeadingLevel":0,"useIngress":true,"ingressFontNode":"13.4c73ddc2178d03ec3374a5f","ingressFontClass":"uu-text","ingressHeadingLevel":0,"useIngressLimit":true,"ingressLimit":"80","zebraStripes1ColorHex":"#000000","zebraStripes2ColorHex":"#000000","zebraStripes3ColorHex":"#000000"},"customTags":"","customTagsRaw":"","customTagsArray":[{"key":"","value":""}],"useLegacySettings":false,"legacySettings":{"pagetype":null,"subtreeId":"","subtreePage":null},"nonce":"7a2926e0-f93b-11f1-9909-8709e9ba3ea9"},"rendering":"{\"useHeader\":null,\"headerText\":\"Recommended\",\"headerFontNode\":\"13.4c73ddc2178d03ec3374a5f\",\"headerFontClass\":\"uu-text\",\"headerFontHeadingLevel\":0,\"zebrastripes1\":false,\"zebrastripes2\":false,\"zebrastripes3\":false,\"zebraStripes1ColorNode\":\"35.4c73ddc2178d03ec3374a76\",\"zebraStripes2ColorNode\":\"35.4c73ddc2178d03ec3374a76\",\"zebraStripes3ColorNode\":\"35.4c73ddc2178d03ec3374a76\",\"cols\":\"1\",\"useImg\":true,\"fallbackImgNode\":null,\"fallbackImgURI\":\"\",\"titleFontNode\":\"13.4c73ddc2178d03ec3374a5f\",\"titleFontClass\":\"uu-text\",\"titleFontHeadingLevel\":0,\"useIngress\":true,\"ingressFontNode\":\"13.4c73ddc2178d03ec3374a5f\",\"ingressFontClass\":\"uu-text\",\"ingressHeadingLevel\":0,\"useIngressLimit\":true,\"ingressLimit\":\"80\",\"zebraStripes1ColorHex\":\"#000000\",\"zebraStripes2ColorHex\":\"#000000\",\"zebraStripes3ColorHex\":\"#000000\"}","route":"/"});</script>
+<script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerApp({applicationId:'marketplace.reakai.rekai-webapp|1.6.5',htmlElementId:'svid12_3b87f6da19633e017b13658e',route:'/',portletId:'12.3b87f6da19633e017b13658e',locale:'sv',defaultLocale:'en',webAppId:'marketplace.reakai.rekai-webapp',webAppVersion:'1.6.5',webAppAopId:'360.b6efeda19d72469b8d11b44',webAppImportTime:'1776099808956',requiredLibs:{},childComponentStateExtractionStrategy:'BY_ID'});</script></div>
+<div class="sv-custom-module sv-se-uu-uit-webb-webapp-meta-manager sv-template-portlet
+" id="svid12_3e29021f19ab364c5bb2993c"><div id="Metahanterare"><!-- Meta-hanterare --></div></div>
+<div class="sv-custom-module sv-se-uu-uit-webb-webapp-cookie-consent sv-template-portlet
+" id="svid12_1e25c43e1a1e31bc380faaf"><div id="AnvandareKakmedgivande"><!-- Användare - Kakmedgivande --></div><div data-cid="12.1e25c43e1a1e31bc380faaf"></div><script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9" >AppRegistry.registerBootstrapData('12.1e25c43e1a1e31bc380faaf','12.1e25c43e1a1e31bc380faaf','AGNOSTIC_RENDERER');</script><script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerInitialState('12.1e25c43e1a1e31bc380faaf',{"optionalCookies":[{"displayName":"_rspkrLoadCore","cookieIdentifier":"rspkrloadcore"},{"displayName":"ReadSpeakerSettings","cookieIdentifier":"readspeakersettings"},{"displayName":"dcrsettings","cookieIdentifier":"dcrsettings"},{"displayName":"google tag manager analytic","cookieIdentifier":"google-tag-manager-analytic"},{"displayName":"nmstat","cookieIdentifier":"nmstat"},{"displayName":"stg_externalReferrer","cookieIdentifier":"stgexternalreferrer"},{"displayName":"stg_traffic_source_priority","cookieIdentifier":"stgtrafficsourcepriority"},{"displayName":"stg_returning_visitor","cookieIdentifier":"stgreturningvisitor"},{"displayName":"stg_last_interaction","cookieIdentifier":"stglastinteraction"},{"displayName":"_pk_id*","cookieIdentifier":"pkid"},{"displayName":"_pk_ses*","cookieIdentifier":"pkses"},{"displayName":"google tag manager marketing","cookieIdentifier":"google-tag-manager-marketing"},{"displayName":"_gcl_au","cookieIdentifier":"gclau"},{"displayName":"sv-youtube-embed","cookieIdentifier":"sv-internal-sv-youtube-embed"}],"rejectedCookies":[]});</script>
+<script nonce="7a2926e0-f93b-11f1-9909-8709e9ba3ea9">AppRegistry.registerApp({applicationId:'se.uu.uit.webb.webapp-cookie-consent|1.1.0',htmlElementId:'svid12_1e25c43e1a1e31bc380faaf',route:'/',portletId:'12.1e25c43e1a1e31bc380faaf',locale:'sv',defaultLocale:'en',webAppId:'se.uu.uit.webb.webapp-cookie-consent',webAppVersion:'1.1.0',webAppAopId:'360.1a69fb5a1a1e4bc4157ed22',webAppImportTime:'1795072830325',requiredLibs:{}});</script></div>
+</div>
+
+
+
+
+<script src="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/envision/envision.js"></script>
+<script src="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/utils.js"></script>
+<script src="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/portlets.js"></script>
+
+<script src="/download/18.579c19d717c11707086bbab/1777267188644/same-heights-for-puffs.js"></script>
+<script src="/download/18.1689721317ce9d323431335a/1757996074169/fix-archive-list.js"></script>
+<script src="/download/18.707c43a6199c2dbaa2c41f5/1759997482243/calculate-scrollbar-width.js"></script>
+<script src="/download/18.372739df18d8724e32ee2f8/1757996052127/collapsible-content-scroll-into-view.js"></script>
+<script src="/download/18.44b50ef7182d2dc6e817dec/1757996067646/correct-width-for-search-suggestions.js"></script>
+<script src="/download/18.3f858c3182e8f9dd19195c6/1761548528313/same-margin-for-puffs.js"></script>
+<script src="/download/18.4baa7f8118723120631afb1/1758619150437/fix-links-with-call-to-action.js"></script>
+<script src="https://siteimproveanalytics.com/js/siteanalyze_8074.js" async></script>
+<script src="/download/18.6d53d971199371e5c38150cf/1757995736828/hide-empty-paragraphs.js"></script>
+<script src="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/js/webAppExternals/react_18_3.js"></script>
+<script src="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.1a69fb5a1a1e4bc4157ed22/1795072830325/webapp-assets.js"></script>
+<script src="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.53e82b881a0867789ba1d046/1789459813759/webapp-assets.js"></script>
+<script src="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.5b9958ac1a22d4b4bdcd69e/1796294448614/webapp-assets.js"></script>
+<script src="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.29a2bd841984f5e8cdd59d8/1753866056840/webapp-assets.js"></script>
+<script src="/webapp-resource/4.5d2bf5ad1791d0816f432b91/360.b6efeda19d72469b8d11b44/1776099808956/webapp-assets.js"></script>
+<script src="/sitevision/system-resource/3df8c43a20ba4aad8ede73165bdfa46401abf6f690597d800fb3873827e145dc/webapps/webapp_sdk-legacy.js"></script>
+</body>
+</html>
