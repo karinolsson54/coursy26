@@ -1,24 +1,119 @@
 import { StaticData } from "./StaticData.js";
 
-const data = new StaticData();
-const code = "TTF2Y";
-const program = data.programs[code];
+const DEFAULT_PROGRAM_CODE = "TIE2Y";
 
-const dist = data.subjectDistribution(code);
-const sum = Object.values(dist).reduce((a, b) => a + b, 0);
+function getProgramReport(programCode = DEFAULT_PROGRAM_CODE) {
+  const data = new StaticData();
+  const programName = data.studyData.programNames.sv[programCode]?.[0];
+  const courses = Object.entries(data.studyData.courses)
+    .map(([code, course]) => {
+      const programEntry = (course.in_programs || []).find(
+        entry => entry.program === programCode
+      );
+      if (!programEntry) return null;
 
-const codes = program.courses.map(c => c.code);
-const duplicateCodes = [...new Set(codes.filter((c, i) => codes.indexOf(c) !== i))];
-const totalCredits = program.courses.reduce((a, c) => a + Number(c.credits), 0);
-const noSubjectsCredits = program.courses
-  .filter(c => c.mandatory !== false && !c.subjects.length)
-  .reduce((a, c) => a + Number(c.credits), 0);
+      const semesters = [...new Set(
+        (programEntry["semester-period"] || [])
+          .map(period => period.semester)
+          .filter(semester => semester < 7)
+      )].sort((a, b) => a - b);
+      if (semesters.length === 0) return null;
 
-console.log({
-  sum,
-  courseCount: program.courses.length,
-  totalCredits,
-  noSubjectsCredits,
-  duplicateCodes,
-});
-console.log(dist);
+      const classifications = course.classifications || [];
+      const subjects = [...new Set(classifications.flatMap(classification => {
+        const subjectName = classification.replace(/\s+[A-Z]\d[A-Z]$/, "");
+        return data.studyData.subjects_sv[subjectName] || [];
+      }))];
+
+      return {
+        code,
+        name: data.studyData.courseNames.sv[code]?.[0] || code,
+        credits: course.credits,
+        classifications,
+        subjects,
+        mandatory: programEntry.mandatory !== false,
+        semesters
+      };
+    })
+    .filter(Boolean)
+    .sort((a, b) => a.code.localeCompare(b.code));
+
+  if (courses.length === 0) {
+    throw new Error(`Hittade inga kurser för programkoden "${programCode}".`);
+  }
+
+  const creditsBySubject = {};
+  let totalCredits = 0;
+  let coursesWithoutCredits = 0;
+
+  for (const course of courses) {
+    const credits = Number(course.credits);
+    if (course.credits === null || course.credits === undefined || !Number.isFinite(credits)) {
+      coursesWithoutCredits++;
+      continue;
+    }
+
+    totalCredits += credits;
+    const subject = course.mandatory
+      ? course.subjects.length ? course.subjects : ["Okategoriserade"]
+      : ["Valbara"];
+    const creditsPerSubject = credits / subject.length;
+
+    for (const subjectName of subject) {
+      creditsBySubject[subjectName] = (creditsBySubject[subjectName] || 0) + creditsPerSubject;
+    }
+  }
+
+  const subjectDistribution = Object.entries(creditsBySubject)
+    .map(([subject, credits]) => ({
+      subject,
+      credits,
+      percentage: totalCredits ? credits / totalCredits * 100 : 0
+    }))
+    .sort((a, b) => b.credits - a.credits);
+
+  return {
+    programCode,
+    programName: programName || programCode,
+    courseCount: courses.length,
+    totalCredits,
+    coursesWithoutCredits,
+    courses,
+    subjectDistribution
+  };
+}
+
+function printProgramReport(programCode) {
+  const report = getProgramReport(programCode);
+  console.log(`${report.programName} (${report.programCode})`);
+  console.log(`Kurser: ${report.courseCount}`);
+  console.log(`Totalt antal hp med angivna credits: ${report.totalCredits}`);
+  console.log(`Kurser utan angivna credits: ${report.coursesWithoutCredits}`);
+
+  console.log("\nKurser");
+  console.table(report.courses.map(course => ({
+    Kurskod: course.code,
+    Kursnamn: course.name,
+    hp: course.credits ?? "-",
+    Klassifikationer: course.classifications.join(", ") || "-",
+    Ämnen: course.subjects.join(", ") || "-",
+    Typ: course.mandatory ? "Obligatorisk" : "Valbar",
+    Läsperioder: course.semesters.join(", ") || "-"
+  })));
+
+  console.log("\nÄmnesfördelning");
+  console.table(report.subjectDistribution.map(subject => ({
+    Ämne: subject.subject,
+    hp: subject.credits.toFixed(2),
+    procent: `${subject.percentage.toFixed(1)}%`
+  })));
+}
+
+const isExecutedDirectly = process.argv[1]
+  && fileURLToPath(import.meta.url) === resolve(process.argv[1]);
+
+if (isExecutedDirectly) {
+  printProgramReport(process.argv[2] || DEFAULT_PROGRAM_CODE);
+}
+
+export { getProgramReport, printProgramReport };
