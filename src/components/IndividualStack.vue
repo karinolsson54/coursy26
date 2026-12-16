@@ -89,7 +89,7 @@
     border-radius: 12px;
     color: black;
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
     overflow: hidden;
     flex: 1;
     min-height: 0;
@@ -113,7 +113,7 @@ margin:auto;
 
 .handle{
     position: absolute;
-    top: -5px;
+    bottom: -5px;
     left: 0;
     width: 100%;
     height: 10px;
