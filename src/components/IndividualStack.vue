@@ -65,7 +65,7 @@
     const [lowerName, lowerShare] = entries[dragIndex];
     const [upperName, upperShare] = entries[dragIndex + 1];
     const pairTotal = lowerShare + upperShare;
-    const newLower = Math.min(pairTotal - 0.01, Math.max(0.01, lowerShare + pos2 / barHeight));
+    const newLower = Math.min(pairTotal - 0.05, Math.max(0.05, lowerShare + pos2 / barHeight));
 
     emit('update:distribution', {
       ...props.distribution,
