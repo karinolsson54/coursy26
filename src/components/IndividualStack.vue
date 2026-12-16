@@ -58,7 +58,7 @@
     e = e || window.event;
     e.preventDefault();
     // calculate the new cursor position:
-    pos2 = pos4 - e.clientY;
+    pos2 = e.clientY - pos4;
     pos4 = e.clientY;
     // flyttar andel mellan två grannsegment
     const entries = Object.entries(props.distribution);
