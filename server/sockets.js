@@ -8,6 +8,16 @@ function sockets(io, socket, data, staticData) {
     socket.emit('randomCourseQuestion', staticData.getRandomCourseQuestion(lang));
   });
 
+  socket.on('getProgramDistribution', function(userDistribution) {
+    if (!userDistribution || typeof userDistribution !== 'object' || Array.isArray(userDistribution)) {
+      socket.emit('programMatchesError', 'Ogiltig användarfördelning.');
+      return;
+    }
+
+    const matches = staticData.getTopProgramMatches(userDistribution);
+    socket.emit('programMatches', matches);
+  });
+
   socket.on('createRoom', function(d) {
     data.createRoom(d.roomId, d.lang)
     socket.emit('roomData', data.getRoom(d.roomId));

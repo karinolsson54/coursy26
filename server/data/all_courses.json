@@ -5459,7 +5459,7 @@
                         "period": 4
                     }
                 ],
-                "mandatory": false
+                "mandatory": true
             },
             {
                 "program": "TBM1K_BIKG",
@@ -18606,7 +18606,7 @@
                         "period": 4
                     }
                 ],
-                "mandatory": false
+                "mandatory": true
             }
         ]
     },
@@ -19110,7 +19110,7 @@
     },
     "2JS905": {
         "credits": 5,
-        "classifications": [],
+        "classifications": ["Hållbar utveckling A1E"],
         "in_programs": [
             {
                 "program": "TES2Y",
@@ -19224,24 +19224,6 @@
                     }
                 ],
                 "mandatory": true
-            }
-        ]
-    },
-    "EX0946": {
-        "credits": 15,
-        "classifications": [
-            "Teknik G2E"
-        ],
-        "in_programs": [
-            {
-                "program": "TES2Y",
-                "semester-period": [
-                    {
-                        "semester": 6,
-                        "period": 4
-                    }
-                ],
-                "mandatory": false
             }
         ]
     },
@@ -29843,7 +29825,7 @@
                         "period": 3.5
                     }
                 ],
-                "mandatory": false
+                "mandatory": true
             },
             {
                 "program": "TGE1K_BIKG",
@@ -37003,7 +36985,7 @@
     "1FA499": {
         "credits": 15,
         "classifications": [
-            "Teknik G2E (Period 4)"
+            "Teknik"
         ],
         "in_programs": [
             {
@@ -38059,7 +38041,7 @@
                         "profile": "läkemedel"
                     }
                 ],
-                "mandatory": false
+                "mandatory": true
             }
         ]
     },
@@ -44552,7 +44534,7 @@
     },
     "1TM036": {
         "credits": 5,
-        "classifications": [],
+        "classifications": ["Teknik"],
         "in_programs": [
             {
                 "program": "TME1Y",
@@ -45926,24 +45908,6 @@
             }
         ]
     },
-    "1DL931": {
-        "credits": 15,
-        "classifications": [
-            "Teknik G2E"
-        ],
-        "in_programs": [
-            {
-                "program": "TST2Y",
-                "semester-period": [
-                    {
-                        "semester": 6,
-                        "period": 4
-                    }
-                ],
-                "mandatory": false
-            }
-        ]
-    },
     "1TE691": {
         "credits": 15,
         "classifications": [
@@ -45958,7 +45922,7 @@
                         "period": 4
                     }
                 ],
-                "mandatory": false
+                "mandatory": true
             }
         ]
     },
