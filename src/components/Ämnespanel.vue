@@ -36,6 +36,8 @@ import { ref, computed } from 'vue'
 import MinStapel from '@/components/MinStapel.vue'
 import generalSubjects from '../../server/data/General_subject.json'
 
+const emit = defineEmits(['distribution-changed'])
+
 const subjectCategories = [...new Set(Object.values(generalSubjects).flat())]
 
 const categoryColors = {
@@ -83,6 +85,8 @@ function toggleSubject(category) {
   }
 
   distribution.value = result
+
+  emit('distribution-changed', distribution.value)
 }
 
 

@@ -166,4 +166,76 @@ StaticData.prototype.subjectDistribution = function (programCode) {
   }
   return distribution;
 };
+
+StaticData.prototype.getTopProgramMatches = function (userDistribution) {
+  function normalize(distribution) {
+    if (!distribution || typeof distribution !== "object") {return null;}
+
+  const normalized = {};
+  let total = 0;
+
+  for (const subject in distribution) {
+    const share = distribution[subject];
+
+    if (subject !== "Optional" && Number.isFinite(share) && share >= 0) {
+      normalized[subject] = share;
+      total += share;
+    }
+  }
+
+  if (total === 0) {
+    return null;
+  }
+
+  for (const subject in normalized) {
+    normalized[subject] = normalized[subject] / total;
+  }
+
+  return normalized;
+}
+
+const user = normalize(userDistribution);
+
+if (!user) {
+  return [];
+}
+
+const matches = [];
+const programs = Object.values(this.programs);
+
+for (const program of programs) {
+  const programDistribution = this.subjectDistribution(program.code);
+  const normalizedProgram = normalize(programDistribution);
+
+  if (!normalizedProgram) {
+    continue;
+  }
+
+  const allSubjects = new Set([...Object.keys(user), ...Object.keys(normalizedProgram)]);
+
+  let distance = 0;
+
+  for (const subject of allSubjects) {
+    const userShare = user[subject] || 0;
+    const programShare = normalizedProgram[subject] || 0;
+    distance += Math.abs(userShare - programShare);
+  }
+
+  const programName = this.studyData.programNames.sv[program.code]?.[0] || program.code;
+
+  matches.push({
+    programCode: program.code,
+    programName: programName,
+    score: Math.max(0, 1 - distance / 2),
+    distribution: normalizedProgram
+  });
+}
+
+matches.sort(function (a, b) {
+  return b.score - a.score;
+});
+
+return matches.slice(0, 3);
+}
+
 export { StaticData };
