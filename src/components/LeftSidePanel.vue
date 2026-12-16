@@ -29,13 +29,13 @@
         @click="clearSubjectsList()">
         Rensa
     </button>
-    <MinStapel v-model:distribution="distribution" :colors="categoryColors" />    </section>
+    <IndividualStack v-model:distribution="distribution" :colors="categoryColors" />    </section>
   </div>
 </template>
 
 <script setup>
 import { ref, computed } from 'vue'
-import MinStapel from '@/components/MinStapel.vue'
+import IndividualStack from '@/components/IndividualStack.vue'
 import generalSubjects from '../../server/data/General_subject.json'
 
 const subjectCategories = ['Biologi',

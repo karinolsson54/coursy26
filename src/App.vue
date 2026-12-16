@@ -1,6 +1,6 @@
 <script setup>
 import { RouterView } from 'vue-router'
-import SubjectPanel from '@/components/Ämnespanel.vue'
+import SubjectPanel from '@/components/LeftSidePanel.vue'
 import TopBar from '@/components/TopBar.vue'
 </script>
 
