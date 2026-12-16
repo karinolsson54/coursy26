@@ -38,6 +38,7 @@ import { ref, computed } from 'vue'
 import IndividualStack from '@/components/IndividualStack.vue'
 import generalSubjects from '../../server/data/General_subject.json'
 
+<<<<<<< HEAD:src/components/LeftSidePanel.vue
 const subjectCategories = ['Biologi',
   'Ekonomi',
   'Fysik',
@@ -47,6 +48,11 @@ const subjectCategories = ['Biologi',
   'Miljö',
   'Samhälle',
   'Teknik',]
+=======
+const emit = defineEmits(['distribution-changed'])
+
+const subjectCategories = [...new Set(Object.values(generalSubjects).flat())]
+>>>>>>> Test-av-annan-uträkning:src/components/Ämnespanel.vue
 
 const categoryColors = {
   Biologi:   '#7ed957',  // grön
@@ -98,8 +104,15 @@ function toggleSubject(category) {
     result[category] = 1 / (n + 1)
   }
 
-const sortedKeys = Object.keys(result).sort((b, a) => a.localeCompare(b, 'sv'));
+<<<<<<< HEAD:src/components/LeftSidePanel.vue
+const sortedKeys = Object.keys(result).sort((a, b) => a.localeCompare(b, 'sv'));
 const sorted = {}
+=======
+  distribution.value = result
+
+  emit('distribution-changed', distribution.value)
+}
+>>>>>>> Test-av-annan-uträkning:src/components/Ämnespanel.vue
 
 for (const key of sortedKeys) {
 

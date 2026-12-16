@@ -2,6 +2,13 @@
 import { RouterView } from 'vue-router'
 import SubjectPanel from '@/components/LeftSidePanel.vue'
 import TopBar from '@/components/TopBar.vue'
+import { ref } from 'vue'
+
+const userDistribution = ref({})
+
+function updateUserDistribution(distribution) {
+  userDistribution.value = { ...distribution}
+}
 </script>
 
 <template>
@@ -9,10 +16,12 @@ import TopBar from '@/components/TopBar.vue'
     <TopBar />
   <div class="layout">
     <aside class="left-column">
-      <SubjectPanel />
+      <SubjectPanel @distribution-changed="updateUserDistribution" />
     </aside>
     <main class="right-column">
-      <RouterView />
+      <RouterView v-slot="{ Component, route }">
+        <component :is="Component" v-bind="route.name === 'Start' ? { userDistribution } : {}"/>
+      </RouterView>
     </main>
   </div>
   </div>
