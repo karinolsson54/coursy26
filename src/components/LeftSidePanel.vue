@@ -98,7 +98,7 @@ function toggleSubject(category) {
     result[category] = 1 / (n + 1)
   }
 
-const sortedKeys = Object.keys(result).sort((a, b) => a.localeCompare(b, 'sv'));
+const sortedKeys = Object.keys(result).sort((b, a) => a.localeCompare(b, 'sv'));
 const sorted = {}
 
 for (const key of sortedKeys) {
@@ -152,6 +152,9 @@ distribution.value = sorted
   color: white;
   border-radius: 6px;
   cursor: pointer;
+  padding: 0.5rem 1rem;
+  font-size: 1.3rem;
+  font-weight: bold;  
 }
 
 .subject-button.selected {
