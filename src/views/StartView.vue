@@ -3,10 +3,10 @@
     <section class="right-rectangles">
       <article
         v-for="match in programMatches"
-        :key="match.code"
+        :key="match.programCode"
         class="rectangle"
       >
-        <h2>{{ match.name }}</h2>
+        <h2>{{ match.programName }}</h2>
         <p>{{ (match.score * 100).toFixed(1) }} % match</p>
       </article>
     </section>
