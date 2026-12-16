@@ -38,7 +38,8 @@ import { ref, computed } from 'vue'
 import IndividualStack from '@/components/IndividualStack.vue'
 import generalSubjects from '../../server/data/General_subject.json'
 
-<<<<<<< HEAD:src/components/LeftSidePanel.vue
+const emit = defineEmits(['distribution-changed'])
+
 const subjectCategories = ['Biologi',
   'Ekonomi',
   'Fysik',
@@ -48,11 +49,6 @@ const subjectCategories = ['Biologi',
   'Miljö',
   'Samhälle',
   'Teknik',]
-=======
-const emit = defineEmits(['distribution-changed'])
-
-const subjectCategories = [...new Set(Object.values(generalSubjects).flat())]
->>>>>>> Test-av-annan-uträkning:src/components/Ämnespanel.vue
 
 const categoryColors = {
   Biologi:   '#7ed957',  // grön
@@ -104,25 +100,15 @@ function toggleSubject(category) {
     result[category] = 1 / (n + 1)
   }
 
-<<<<<<< HEAD:src/components/LeftSidePanel.vue
 const sortedKeys = Object.keys(result).sort((a, b) => a.localeCompare(b, 'sv'));
 const sorted = {}
-=======
-  distribution.value = result
-
-  emit('distribution-changed', distribution.value)
-}
->>>>>>> Test-av-annan-uträkning:src/components/Ämnespanel.vue
 
 for (const key of sortedKeys) {
-
-sorted[key] = result[key]
-
-
+  sorted[key] = result[key]
 }
 distribution.value = sorted
+emit('distribution-changed', distribution.value)
 }
-
 
 </script>
 
@@ -165,10 +151,10 @@ distribution.value = sorted
   color: white;
   border-radius: 6px;
   cursor: pointer;
-  height: 2rem;          /* kollegans rad, tillbaka */
-  padding: 0 1rem;       /* var 0.5rem 1rem: ingen vertikal padding, annars ryms inte texten */
-  font-size: 1.3rem;
+  height: 2rem; 
+  padding: 0 1rem; 
   font-weight: bold;
+  font-size: 1.2rem;
 }
 
 .subject-button.selected {
