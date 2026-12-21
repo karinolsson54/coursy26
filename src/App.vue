@@ -9,6 +9,8 @@ const userDistribution = ref({})
 function updateUserDistribution(distribution) {
   userDistribution.value = { ...distribution}
 }
+
+
 </script>
 
 <template>
@@ -44,6 +46,11 @@ function updateUserDistribution(distribution) {
 .right-column {
   min-width: 0;
   min-height: 0;
+}
+
+.right-column {
+  background: white url('@/assets/UU_logo_grey.svg') no-repeat -1rem -7rem / 190%;
+  background-filter: grayscale(1);
 }
 </style>
 
