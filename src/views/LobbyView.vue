@@ -1,7 +1,7 @@
 <template>
   <main class="lobby">
     <h1>Lobby</h1>
-    <p>Rums-ID: {{ roomId }}</p>
+    <h2>Rums-ID: {{ roomId }}</h2>
     <p v-if="errorMessage" role="alert">{{ errorMessage }}</p>
     <p>Gör din ideologiska ämnesfördelning och klicka sedan på "Skicka"</p>
     <p>för att kunna jämföra med andra deltagare i samma rum.</p>
@@ -39,7 +39,7 @@ export default {
     handleRoomJoinError: function (message) {
       this.errorMessage = message;
     },
-    submitSubjectLobby: function () {
+    submitSubjectLobby: function () { 
       socket.emit(this.roomId, this.userDistribution)
     }
   }
