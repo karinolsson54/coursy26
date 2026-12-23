@@ -1,13 +1,35 @@
-<script setup>
+<script>
 import { RouterView } from 'vue-router'
 import SubjectPanel from '@/components/LeftSidePanel.vue'
 import TopBar from '@/components/TopBar.vue'
-import { ref } from 'vue'
 
-const userDistribution = ref({})
+function getSessionDistribution() {
+  try {
+    const storedDistribution = sessionStorage.getItem('userDistribution')
+    return storedDistribution ? JSON.parse(storedDistribution) : {}
+  } catch {
+    return {}
+  }
+}
 
-function updateUserDistribution(distribution) {
-  userDistribution.value = { ...distribution}
+export default {
+  name: 'App',
+  components: {
+    RouterView,
+    SubjectPanel,
+    TopBar
+  },
+  data: function () {
+    return {
+      userDistribution: getSessionDistribution()
+    }
+  },
+  methods: {
+    updateUserDistribution: function (distribution) {
+      this.userDistribution = { ...distribution }
+      sessionStorage.setItem('userDistribution', JSON.stringify(distribution))
+    }
+  }
 }
 
 
@@ -18,7 +40,10 @@ function updateUserDistribution(distribution) {
     <TopBar />
   <div class="layout">
     <aside class="left-column">
-      <SubjectPanel @distribution-changed="updateUserDistribution" />
+      <SubjectPanel
+        :initial-distribution="userDistribution"
+        @distribution-changed="updateUserDistribution"
+      />
     </aside>
     <main class="right-column">
       <RouterView v-slot="{ Component, route }">
