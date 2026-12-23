@@ -7,6 +7,10 @@ const loadJSON = fileName =>
 function StaticData() {
   this.studyData = {
     courses: loadJSON("all_courses.json"),
+    programLinks: {
+      en: loadJSON("program_links_en.json"),
+      sv: loadJSON("program_links_sv.json")
+    },
     programNames: {
       en: loadJSON("program_names_en.json"),
       sv: loadJSON("program_names_sv.json")
@@ -200,6 +204,7 @@ if (!user) {
   return [];
 }
 
+const selectedSubjects = Object.keys(user);
 const matches = [];
 const programs = Object.values(this.programs);
 
@@ -226,6 +231,7 @@ for (const program of programs) {
   matches.push({
     programCode: program.code,
     programName: programName,
+    programUrl: this.studyData.programLinks.sv[program.code] || null,
     score: Math.max(0, 1 - distance / 2),
     distribution: normalizedProgram
   });

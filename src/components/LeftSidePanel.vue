@@ -37,6 +37,15 @@ export default {
 
   emits: ['distribution-changed'],
 
+  props: {
+    initialDistribution: {
+      type: Object,
+      default: function () {
+        return {}
+      }
+    }
+  },
+
   data: function () {
     return {
       subjectCategories: [
@@ -64,8 +73,12 @@ export default {
         Optional: '#d0d0d0'
       },
 
-      distribution: {}
+      distribution: Object.assign({}, this.initialDistribution)
     }
+  },
+
+  mounted: function () {
+    this.$emit('distribution-changed', Object.assign({}, this.distribution))
   },
 
   computed: {

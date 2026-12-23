@@ -6,25 +6,41 @@
       :key="match.programCode"
       class="program-column"
     >
-      <h2 class="program-name">{{ match.programName }}</h2>
+      <h2
+        class="program-name"
+        :style="{ fontSize: titleFontSize(match.programName) }"
+      >
+        <a
+          v-if="match.programUrl"
+          class="program-name-link"
+          :href="match.programUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ match.programName }}
+        </a>
+        <span v-else>{{ match.programName }}</span>
+      </h2>
       <p class="match-score">{{ (match.score * 100).toFixed(1) }} % match</p>
 
-      <div
-        class="program-bar"
-        role="img"
-        :aria-label="match.programName + ' ämnesfördelning'"
-      >
-        <div
-          v-for="(share, subject) in match.distribution"
-          :key="subject"
-          class="program-segment"
-          :style="{
-            height: share * 100 + '%',
-            backgroundColor: categoryColors[subject]
-          }"
-          :title="subject + ': ' + Math.round(share * 100) + '%'"
+      <div class="program-bar-shell">
+        <div 
+          class="program-bar"
+          role="img"
+          :aria-label="match.programName + ' ämnesfördelning'"
         >
-          {{ subject }}
+          <div
+            v-for="(share, subject) in match.distribution"
+            :key="subject"
+            class="program-segment"
+            :style="{
+              height: share * 100 + '%',
+              backgroundColor: categoryColors[subject]
+            }"
+            :title="subject + ': ' + Math.round(share * 100) + '%'"
+          >
+            {{ subject }}
+          </div>
         </div>
       </div>
     </article>
@@ -109,28 +125,59 @@
 
       handleProgramMatchesError: function (errorMessage) {
         this.matchError = errorMessage;
+      },
+
+      titleFontSize: function (name) {
+        const length = name ? name.length : 0;
+
+        if (length <= 24) {
+          return '1.35rem';
+        }
+
+        if (length <= 32) {
+          return '1.15rem';
+        }
+
+        if (length <= 42) {
+          return '1rem';
+        }
+
+        if (length <= 52) {
+          return '0.85rem';
+        }
+
+        return '0.75rem';
       }
     }
   }
 </script>
 
 <style scoped>
-.program-bar {
-  width: 4rem;
-  height: 12rem;
-  display: flex;
-  flex-direction: column;
+.program-bar-shell {
+  width: 100%;
+  height: 30rem;
+  max-width: 15rem;
+  background-color: rgb(230, 230, 230);
+  border-radius: 12px;
   overflow: hidden;
-  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.program-bar {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
 }
 
 .program-segment {
   width: 100%;
-  flex-shrink: 0;
   display: grid;
   place-items: center;
   overflow: hidden;
   font-size: 0.65rem;
+  box-sizing: border-box;
 }
 
 .start-grid {
@@ -152,25 +199,57 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 5rem;
-  padding: 5.25rem 3.5rem 2.5rem;
+  padding: 2.5rem 3.5rem 2.5rem;
+  align-items: start;
 }
 
 .program-column {
   min-width: 0;
-  background-color: rgb(230, 230, 230);
-  border-radius: 12px;
+  width: 100%;
   color: black;
   display: grid;
-  place-items: center;
+  grid-template-rows: 2rem 2rem 30rem;
+  justify-items: center;
+  row-gap: 0.75rem;
 }
 
 .program-name {
   margin: 0;
-  min-height: 3.6rem;
+  height: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 0.95;
+  overflow: hidden;
+}
+
+.program-name-link {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
+.program-name-link:hover {
+  text-decoration: underline;
+}
+
+.program-name-link:focus-visible {
+  outline: 2px solid rgb(153, 0, 0);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .match-score {
   margin: 0;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1;
 }
 
 
