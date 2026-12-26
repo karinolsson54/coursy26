@@ -226,12 +226,18 @@ for (const program of programs) {
     distance += Math.abs(userShare - programShare);
   }
 
-  const programName = this.studyData.programNames.sv[program.code]?.[0] || program.code;
+  const programName = {
+    sv: this.studyData.programNames.sv[program.code]?.[0] || program.code,
+    en: this.studyData.programNames.en[program.code]?.[0] || program.code
+  };
 
   matches.push({
     programCode: program.code,
     programName: programName,
-    programUrl: this.studyData.programLinks.sv[program.code] || null,
+    programUrl: {
+      sv: this.studyData.programLinks.sv[program.code] || null,
+      en: this.studyData.programLinks.en[program.code] || null
+    },
     score: Math.max(0, 1 - distance / 2),
     distribution: normalizedProgram
   });

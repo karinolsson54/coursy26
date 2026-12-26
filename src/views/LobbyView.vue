@@ -1,15 +1,14 @@
 <template>
   <main class="lobby">
     <h1>Lobby</h1>
-    <h2>Rums-ID: {{ roomId }}</h2>
+    <h2>{{ t('roomID') }}: {{ roomId }}</h2>
     <p v-if="errorMessage" role="alert">{{ errorMessage }}</p>
-    <p>Gör din ideologiska ämnesfördelning och klicka sedan på "Skicka"</p>
-    <p>för att kunna jämföra med andra deltagare i samma rum.</p>
+    <p>{{ t('lobbyInfo') }}</p>
     <section>
     <button class="submit-button"
       type="button"
       @click="submitSubjectLobby()">
-      Skicka
+      {{ t('submit') }}
       </button>
     </section>
   </main>
@@ -18,6 +17,7 @@
 <script>
 import io from 'socket.io-client';
 const socket = io("localhost:3000");
+import { t } from '@/language'
 
 export default {
   name: 'LobbyView',
@@ -36,6 +36,7 @@ export default {
     socket.off("roomJoinError", this.handleRoomJoinError);
   },
   methods: {
+    t,
     handleRoomJoinError: function (message) {
       this.errorMessage = message;
     },

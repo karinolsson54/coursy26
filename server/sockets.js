@@ -30,7 +30,7 @@ function sockets(io, socket, data, staticData) {
 
   function joinRoom(roomId) {
     if (!data.roomExists(roomId)) {
-      socket.emit('roomJoinError', 'Det finns inget rum med det rums-ID:t.');
+      socket.emit('roomJoinError', t('noRoom'));
       return;
     }
 

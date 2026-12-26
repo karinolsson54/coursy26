@@ -8,18 +8,18 @@
     >
       <h2
         class="program-name"
-        :style="{ fontSize: titleFontSize(match.programName) }"
+        :style="{ fontSize: titleFontSize(match.programName[lang]) }"
       >
         <a
-          v-if="match.programUrl"
+          v-if="match.programUrl[lang]"
           class="program-name-link"
-          :href="match.programUrl"
+          :href="match.programUrl[lang]"
           target="_blank"
           rel="noopener noreferrer"
         >
-          {{ match.programName }}
+          {{ match.programName[lang] }}
         </a>
-        <span v-else>{{ match.programName }}</span>
+        <span v-else>{{ match.programName[lang] }}</span>
       </h2>
       <p class="match-score">{{ (match.score * 100).toFixed(1) }} % match</p>
 
@@ -27,7 +27,7 @@
         <div 
           class="program-bar"
           role="img"
-          :aria-label="match.programName + ' ämnesfördelning'"
+          :aria-label="match.programName[lang] + ' ämnesfördelning'"
         >
           <div
             v-for="(share, subject) in match.distribution"
@@ -39,7 +39,7 @@
             }"
             :title="subject + ': ' + Math.round(share * 100) + '%'"
           >
-            {{ subject }}
+            {{ subjectName(subject) }}
           </div>
         </div>
       </div>
@@ -55,6 +55,7 @@
 
 <script>
   import io from 'socket.io-client';
+  import { t, subjectName, lang as currentLang } from '@/language'
 
   const socket = io("localhost:3000");
 
@@ -108,6 +109,8 @@
     },
 
     methods: {
+      t,
+      subjectName,
       requestProgramMatches: function (distribution) {
         this.matchError = '';
 
@@ -148,6 +151,9 @@
 
         return '0.75rem';
       }
+    },
+    computed: {
+      lang() { return currentLang.value }
     }
   }
 </script>
