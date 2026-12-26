@@ -1,7 +1,7 @@
 <template>
     <div class="MyBar">
       <span v-if="!Object.keys(distribution).length" class="empty">
-        Min Stapel
+        {{ t('myBar') }}
       </span>
   
       <!-- Lägger till en div för varje ämne i distributionen, med höjd och färg baserat på andelen -->
@@ -10,9 +10,9 @@
         :key="subject"
         class="segment"
         :style="{ height: share * 100 + '%', backgroundColor: colors[subject] }"
-        :title="subject + ': ' + Math.round(share * 100) + '%'"
+        :title="subjectName(subject) + subject + ': ' + Math.round(share * 100) + '%'"
       >
-        {{ subject }} {{ Math.round(share * 100) }}%
+        {{ subjectName(subject) }} {{ Math.round(share * 100) }}%
 
       <!-- Handtag i överkanten, men inte på den överste biten-->
        <div
@@ -25,6 +25,9 @@
   </template>
 
 <script setup>
+
+import { t, subjectName } from '@/language' /* Om options API görs måste metod t läggas till, se CreateView.vue methods */
+
 /*Andel per ämne i distributionen, med färg baserat på kategorifärgerna*/
 
   const props = defineProps({

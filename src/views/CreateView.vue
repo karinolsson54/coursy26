@@ -36,18 +36,21 @@
   </div>-->
 
   <main class="create-room">
-    <h1>Skapa rum</h1>
-    <button type="button" @click="generateRoomCode">
-      Skapa rum
+    <h1>{{ t('createRoom') }}</h1>
+    <p> {{ t('createRoomInfo') }}</p>
+    <button class="create-room-button"
+      type="button" @click="generateRoomCode">
+      {{ t('createRoom') }}    
     </button>
     <p v-if="roomId" class="room-code" aria-live="polite">
-      Rumskod: {{ roomId }}
+      {{ t('roomCode') }}: {{ roomId }}
     </p>
   </main>
 </template>
 
 <script>
 import io from 'socket.io-client';
+import { t, lang, setLang } from '@/language'
 const socket = io("localhost:3000");
 
 export default {
@@ -75,6 +78,7 @@ export default {
     socket.emit( "getUILabels", this.lang );
   },
   methods: {
+    t,
     generateRoomCode: function () {
       const digits = String(Math.floor(Math.random() * 1000000)).padStart(6, "0");
       this.roomId = digits.slice(0, 3) + "-" + digits.slice(3);
@@ -110,11 +114,23 @@ export default {
   align-content: start;
   gap: 1rem;
   padding: 2rem;
+  
 }
 
 .room-code {
   font-size: 1.5rem;
   font-weight: bold;
   letter-spacing: 0.1em;
+}
+
+.create-room-button {
+  background-color: rgb(153, 0, 0);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  height: 2rem; 
+  padding: 0 1rem; 
+  font-weight: 600;
+  font-size: 1.2rem;
 }
 </style>

@@ -10,7 +10,7 @@
         :style="{ backgroundColor: categoryColors[category] }"
         @click="toggleSubject(category)"
       >
-        {{ category }}
+        {{ subjectName(category) }}      
       </button>
 
     
@@ -20,7 +20,7 @@
     <button class="clearButton"
         type="button"
         @click="clearSubjectsList()">
-        Rensa
+        {{ t('clear') }}
     </button>
     <IndividualStack v-model:distribution="distribution" :colors="categoryColors" />    </section>
   </div>
@@ -28,6 +28,7 @@
 
 <script>
 import IndividualStack from '@/components/IndividualStack.vue'
+import { t, subjectName } from '@/language'
 
 export default {
   name: 'LeftSidePanel',
@@ -97,6 +98,8 @@ export default {
   },
 
   methods: {
+    t,
+    subjectName,
     clearSubjectsList: function () {
       this.distribution = {}
     },
