@@ -1,0 +1,3682 @@
+{
+  "1DL034": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y",
+      "TMB2Y"
+    ]
+  },
+  "1DL042": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TST2Y"
+    ]
+  },
+  "1DL201": {
+    "hp": 20,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 20
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1DL210": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1DL221": {
+    "hp": 20,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 20
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1DL301": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "System i teknik och samhälle G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TMB2Y"
+    ]
+  },
+  "1DL305": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1DT003": {
+    "hp": 20,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 20
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1DT051": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1DT093": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1DT350": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1EL002": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1EL004": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Energiteknik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y"
+    ]
+  },
+  "1EL007": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TMA1Y"
+    ]
+  },
+  "1EL016": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y"
+    ]
+  },
+  "1EL066": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1EL402": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1EL781": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Idéhistoria G1N",
+      "System i teknik och samhälle G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "1EL995": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1FA102": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y",
+      "TMV2Y",
+      "TTM2Y"
+    ]
+  },
+  "1FA104": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TIE2Y",
+      "TKT2Y",
+      "TMB2Y",
+      "TST2Y"
+    ]
+  },
+  "1FA105": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y",
+      "TMV2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1FA107": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA2Y"
+    ]
+  },
+  "1FA121": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Matematik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1FA311": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TES2Y"
+    ]
+  },
+  "1FA333": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1FA430": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1FA513": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1FA514": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y",
+      "TMV2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1FA518": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TMA1Y",
+      "TME1Y"
+    ]
+  },
+  "1FA522": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1FA527": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TES2Y",
+      "TTF2Y"
+    ]
+  },
+  "1FA533": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1FA535": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Fysik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1FA540": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y"
+    ]
+  },
+  "1FA607": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1GV185": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Geovetenskap G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1KB016": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G1N"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB018": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G1N"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y",
+      "TMV2Y"
+    ]
+  },
+  "1KB100": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 2.5
+      },
+      {
+        "kategori":"Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1KB103": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB201": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1KB203": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB208": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB210": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1KB211": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1KB282": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1KB300": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y",
+      "TMB2Y",
+      "TMV2Y",
+      "TTM2Y"
+    ]
+  },
+  "1KB301": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1KB308": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB408": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Kemi & material",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Biologi G1F",
+      "Kemi G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB410": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1KB426": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Kemi & material",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Biologi G1F",
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1KB473": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 7.5
+      },
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1KB501": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y",
+      "TTM2Y"
+    ]
+  },
+  "1KB502": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1KB704": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1MA010": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TKT2Y",
+      "TST2Y"
+    ]
+  },
+  "1MA013": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TES2Y",
+      "TIE2Y",
+      "TIT2Y",
+      "TKT2Y",
+      "TMB2Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTM2Y"
+    ]
+  },
+  "1MA016": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TES2Y",
+      "TKT2Y",
+      "TMB2Y"
+    ]
+  },
+  "1MA017": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TIT2Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTM2Y"
+    ]
+  },
+  "1MA024": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TES2Y",
+      "TIE2Y",
+      "TIT2Y",
+      "TMA2Y",
+      "TMB2Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1MA032": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA2Y"
+    ]
+  },
+  "1MA034": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y",
+      "TES2Y",
+      "TIE2Y",
+      "TMB2Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1MA090": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1N"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TES2Y",
+      "TMB2Y",
+      "TMV2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1MA348": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y",
+      "TMA2Y"
+    ]
+  },
+  "1MA350": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TIT2Y",
+      "TKT2Y",
+      "TMA2Y",
+      "TST2Y"
+    ]
+  },
+  "1MA352": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1N"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y",
+      "TEL1Y",
+      "TMA1Y",
+      "TME1Y"
+    ]
+  },
+  "1MA353": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y",
+      "TEL1Y",
+      "TMA1Y",
+      "TME1Y"
+    ]
+  },
+  "1MA354": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y",
+      "TEL1Y",
+      "TMA1Y",
+      "TME1Y"
+    ]
+  },
+  "1MA355": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TMA2Y"
+    ]
+  },
+  "1MA360": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA2Y",
+      "TTF2Y"
+    ]
+  },
+  "1MA361": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA2Y",
+      "TTF2Y"
+    ]
+  },
+  "1MB102": {
+    "hp": 15,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Biologi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MB112": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Biologi G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MB203": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Biologi G1F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MB204": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Biologi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MB311": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Biologi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MB332": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MB335": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 7.5
+      },
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Biologi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1MD016": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1N",
+      "System i teknik och samhälle G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1MD026": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "Människa-datorinteraktion G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1MD034": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "Människa-datorinteraktion G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1MI170": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1MS005": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TIE2Y",
+      "TKT2Y",
+      "TMB2Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTM2Y"
+    ]
+  },
+  "1MS008": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y",
+      "TEL1Y",
+      "TMA1Y",
+      "TME1Y"
+    ]
+  },
+  "1MS029": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1MS321": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1MS926": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Matematik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Matematik G1F",
+      "System i teknik och samhälle G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "1RT155": {
+    "hp": 5,
+    "beslutad_av": "kodprefix + ämne",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "1RT242": {
+    "hp": 5,
+    "beslutad_av": "kodprefix + ämne",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1RT317": {
+    "hp": 5,
+    "beslutad_av": "kodprefix + ämne",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "1RT485": {
+    "hp": 5,
+    "beslutad_av": "kodprefix + ämne",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1RT490": {
+    "hp": 5,
+    "beslutad_av": "kodprefix + ämne",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y",
+      "TES2Y",
+      "TIE2Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTF2Y"
+    ]
+  },
+  "1RT700": {
+    "hp": 5,
+    "beslutad_av": "kodprefix + ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Matematik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Bildanalys och maskininlärning A1N",
+      "Dataanalys A1N",
+      "Datavetenskap A1N",
+      "Matematik A1N",
+      "Teknik A1N"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y",
+      "TTF2Y"
+    ]
+  },
+  "1TD184": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Dataanalys A1N",
+      "Datavetenskap A1N",
+      "Teknik A1N",
+      "Tillämpad beräkningsvetenskap A1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TD342": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Matematik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Matematik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y",
+      "TES2Y",
+      "TIE2Y",
+      "TKT2Y",
+      "TMB2Y",
+      "TME1Y",
+      "TMV2Y",
+      "TST2Y",
+      "TTM2Y"
+    ]
+  },
+  "1TD343": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Matematik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Matematik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TD352": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y",
+      "TIE2Y",
+      "TMB2Y",
+      "TST2Y",
+      "TTF2Y"
+    ]
+  },
+  "1TD354": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap A1N",
+      "Teknik A1N",
+      "Tillämpad beräkningsvetenskap A1N"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TD403": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Matematik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G2F",
+      "Matematik G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1TD433": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y",
+      "TES2Y",
+      "TKT2Y",
+      "TMA1Y",
+      "TMA2Y",
+      "TMB2Y",
+      "TME1Y",
+      "TMV2Y",
+      "TTF2Y",
+      "TTM2Y"
+    ]
+  },
+  "1TD722": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Datavetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMB2Y"
+    ]
+  },
+  "1TE300": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y"
+    ]
+  },
+  "1TE301": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE412": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE431": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE439": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE442": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE443": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE444": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE601": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      },
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TE604": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE605": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE606": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE607": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE609": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE610": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TE623": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE624": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE626": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE633": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      },
+      {
+        "kategori": "Data & IT",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE635": {
+    "hp": 10,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      },
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TE649": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y"
+    ]
+  },
+  "1TE655": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TES2Y"
+    ]
+  },
+  "1TE660": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y"
+    ]
+  },
+  "1TE661": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE662": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE664": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE667": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE668": {
+    "hp": 15,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE669": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE670": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y"
+    ]
+  },
+  "1TE683": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TE686": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TE689": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE691": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "1TE693": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE695": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE702": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "1TE704": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE705": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE708": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TEL2Y"
+    ]
+  },
+  "1TE717": {
+    "hp": 10,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 7.5
+      },
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y",
+      "TIT2Y"
+    ]
+  },
+  "1TE720": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TE743": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Industriell teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y",
+      "TEL1Y",
+      "TEL2Y",
+      "TIT2Y",
+      "TMA1Y",
+      "TMB2Y",
+      "TME1Y"
+    ]
+  },
+  "1TE746": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIT2Y"
+    ]
+  },
+  "1TE758": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TE759": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TE767": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y"
+    ]
+  },
+  "1TE768": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y"
+    ]
+  },
+  "1TE770": {
+    "hp": 10,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE771": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TE780": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 4
+      },
+      {
+        "kategori": "Fysik",
+        "hp": 1
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y",
+      "TME1Y"
+    ]
+  },
+  "1TE786": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TE788": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TE790": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TE791": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TEL1Y",
+      "TEL2Y"
+    ]
+  },
+  "1TG300": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TM000": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TM001": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TKT2Y"
+    ]
+  },
+  "1TM013": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TM024": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Elektro & reglerteknik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TM035": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik A1N",
+      "Teknik A1N"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TM036": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TM038": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TM039": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TM043": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik A1N",
+      "Teknik A1N"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TM044": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTF2Y"
+    ]
+  },
+  "1TM118": {
+    "hp": 10,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 7.5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TM119": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TM120": {
+    "hp": 5,
+    "beslutad_av": "program (gissning)",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TM141": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TM142": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Kemi & material",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Fysik G2F",
+      "Kemi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TM143": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TM144": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Kemi & material",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Kemi G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TTM2Y"
+    ]
+  },
+  "1TS301": {
+    "hp": 15,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS302": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS303": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS318": {
+    "hp": 10,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS320": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS325": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Data & IT",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Bioinformatik A1N",
+      "Industriell teknik A1N",
+      "Teknik A1N"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS330": {
+    "hp": 15,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS332": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TS336": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "1TS343": {
+    "hp": 10,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TS348": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TS357": {
+    "hp": 10,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TS362": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMA1Y"
+    ]
+  },
+  "1TS365": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TS366": {
+    "hp": 10,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TS367": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Maskin & bygg",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TBY1Y"
+    ]
+  },
+  "1TS368": {
+    "hp": 5,
+    "beslutad_av": "kodprefix",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TIE2Y"
+    ]
+  },
+  "1TV000": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Geovetenskap G1N",
+      "Teknik G1N"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1TV015": {
+    "hp": 15,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 7.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 7.5
+      }
+    ],
+    "klassificering": [
+      "Fysik G2F",
+      "Geovetenskap G2F",
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1TV017": {
+    "hp": 15,
+    "beslutad_av": "nivåkod G2E",
+    "kategorier": [
+      {
+        "kategori": "Kandidat-/examensarbete",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Teknik G2E"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1TV021": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Biologi G1F",
+      "Geovetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "1TV024": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Fysik",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Fysik G1F",
+      "Geovetenskap G1F",
+      "Teknik G1F"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "2EH501": {
+    "hp": 15,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 10
+      },
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Ekonomisk historia G1F",
+      "Samhällsgeografi G1F",
+      "System i teknik och samhälle G1F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "2FE021": {
+    "hp": 15,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Industriell ekonomi",
+        "hp": 7.5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 7.5
+      }
+    ],
+    "klassificering": [
+      "Företagsekonomi G1N",
+      "System i teknik och samhälle G1N"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "2JS905": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Energi, miljö & geovetenskap",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "Hållbar utveckling A1E"
+    ],
+    "obligatorisk_i": [
+      "TMV2Y"
+    ]
+  },
+  "3MC126": {
+    "hp": 15,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 15
+      }
+    ],
+    "klassificering": [
+      "Medicinsk vetenskap G1N"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "3PE051": {
+    "hp": 5,
+    "beslutad_av": "manuell",
+    "kategorier": [
+      {
+        "kategori": "Biologi, bioteknik & medicin",
+        "hp": 2.5
+      },
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 2.5
+      }
+    ],
+    "klassificering": [
+      "Teknik G2F"
+    ],
+    "obligatorisk_i": [
+      "TME1Y"
+    ]
+  },
+  "5FT056": {
+    "hp": 5,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 5
+      }
+    ],
+    "klassificering": [
+      "System i teknik och samhälle G2F",
+      "Teoretisk filosofi G2F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  },
+  "5LH650": {
+    "hp": 10,
+    "beslutad_av": "ämne",
+    "kategorier": [
+      {
+        "kategori": "Samhälle & humaniora",
+        "hp": 10
+      }
+    ],
+    "klassificering": [
+      "Idéhistoria G2F",
+      "System i teknik och samhälle G2F"
+    ],
+    "obligatorisk_i": [
+      "TST2Y"
+    ]
+  }
+}
