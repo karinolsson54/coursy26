@@ -37,9 +37,9 @@
               height: share * 100 + '%',
               backgroundColor: categoryColors[subject]
             }"
-            :title="subject + ': ' + Math.round(share * 100) + '%'"
+            :title="(subjectName(subject) || subject) + ': ' + Math.round(share * 100) + '%'"
           >
-            {{ subjectName(subject) }}
+            {{ subjectName(subject) || subject }}
           </div>
         </div>
       </div>
@@ -74,16 +74,17 @@
         programMatches: [],
         matchError: '',
         categoryColors: {
-          Biologi: '#7ed957',
-          Ekonomi: '#ff7a7a',
-          Fysik: '#ffb347',
-          IT: '#5ec8ff',
-          Kemi: '#ffe94d',
-          Matematik: '#ff8ad8',
-          Miljö: '#4fe0c0',
-          Samhälle: '#c8a2ff',
-          Teknik: '#b08a5a'
-        }
+        'Matematik': '#ff8ad8',
+        'Data & IT': '#5ec8ff',
+        'Fysik': '#ffb347',
+        'Elektro & reglerteknik': '#ffe94d',
+        'Kemi & material': '#c6e65a',
+        'Biologi, bioteknik & medicin': '#7ed957',
+        'Energi, miljö & geovetenskap': '#4fe0c0',
+        'Maskin & bygg': '#b08a5a',
+        'Industriell ekonomi': '#ff7a7a',
+        'Samhälle & humaniora': '#c8a2ff'
+      }
       }
     },
 

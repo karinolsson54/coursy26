@@ -19,12 +19,114 @@ function StaticData() {
       en: loadJSON("course_names_en.json"),
       sv: loadJSON("course_names_sv.json")
     },
+    mandatoryCourses: loadJSON("NEW_mandatory_semester_1to6.json"),
+    electiveCourses: loadJSON("NEW_optional_semester_1to6.json"),
+
     classificationsProfiles_en: loadJSON("classifications-profiles_en.json"),
-    subjects_sv: loadJSON("general_subject.json")
+    //subjects_sv: loadJSON("general_subject.json")
   }; 
 
   this.programs = this.buildPrograms();
 }
+
+//NY DEL AV KODEN - NY ÄMNESFÖRDELNING
+const THESIS = "Kandidat-/examensarbete";
+
+StaticData.prototype.buildPrograms = function () {
+  
+  const mandatoryCourses = this.studyData.mandatoryCourses;
+  const electiveCourses = this.studyData.electiveCourses;
+  const programs = {};
+
+  function addCourse (programCode, courseCode, credits, categories, mandatory) {
+    if (!programs[programCode]) {
+      programs[programCode] = { code: programCode, courses: [] };
+  }
+
+  programs[programCode].courses.push({
+    code: courseCode,
+    credits: credits,
+    //classifications: courses[courseCode]?.classifications || [],
+    categories: categories,
+    subjects: categories.map(function (c) { return c.kategori;}),
+    mandatory: mandatory
+  });
+}
+
+for (const courseCode in mandatoryCourses) {
+  const course = mandatoryCourses[courseCode];
+  let categories = course.kategorier;
+
+  //om oklassifierad kurs behålls ändå hp så att det inte glöms bort
+  if (categories.length === 0) {
+    categories=[{ kategori: "Oklassad", hp: course.hp}];
+  }
+
+  //går igenom obligatoriska kurser
+  for (const programCode of course.obligatorisk_i){
+    addCourse(programCode, courseCode, course.hp, categories, true);
+  }
+}
+
+//går igenom valbara kurser
+for (const programCode in electiveCourses) {
+  for (const course of electiveCourses[programCode]) {
+    const categories = [{kategori: course.kategori, hp: course.hp}];
+    addCourse(programCode, course.kurskod, course.hp, categories, false);
+  }
+}
+
+this.allPrograms = Object.values(programs);
+return programs;
+};
+
+//här räknas andelen för varje ämne ut för varje program. Examens/kand.arbete räknas separat för att inte störa ämnesfördelning
+StaticData.prototype.subjectDistribution = function (programCode){
+  const program = this.programs[programCode];
+  if (!program) return {};
+
+  const hpPerCategory = {};
+  let countedCredits = 0;
+  let mandatoryThesisCredits = 0;
+  let electiveThesisCredits = 0;
+
+  //alla kurser behandlas genom tre fall:
+  for (const course of program.courses) {
+    if (course.subjects.includes(THESIS)) { //bortser problemet med kand.arbeten
+      if (course.mandatory) {
+        mandatoryThesisCredits += course.credits;   
+      }
+      else {
+        electiveThesisCredits = course.credits;
+      }
+      continue;
+    }
+
+    if (!course.mandatory) continue;
+
+    //lägg till obligatoriska hp i rätt ämneskategori. Om flera ämnen delas poängen enl. filen NEW_mandatory....
+    for (const part of course.categories) {
+      hpPerCategory[part.kategori] = (hpPerCategory[part.kategori] || 0) + part.hp;
+      countedCredits += part.hp;
+    }
+  }
+
+  const thesisCredits = mandatoryThesisCredits || electiveThesisCredits;
+  const availableCredits = 180 - thesisCredits;
+
+  hpPerCategory.Optional = Math.max(0, availableCredits - countedCredits); //det som inte fyllts av obligatoriska kurser + kand.arbete
+  let total = availableCredits;
+  if (countedCredits > availableCredits) {
+    total = countedCredits;
+  }
+
+  const distribution = {};
+  for (const category in hpPerCategory) {
+    distribution[category] = hpPerCategory[category]/total;
+  }
+  return distribution;
+};
+//SLUT AV NYA DELEN
 
 StaticData.prototype.getUILabels = function (lang) {
   if (!["en", "sv"].some(el => el === lang))

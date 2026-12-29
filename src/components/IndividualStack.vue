@@ -10,9 +10,12 @@
         :key="subject"
         class="segment"
         :style="{ height: share * 100 + '%', backgroundColor: colors[subject] }"
-        :title="subjectName(subject) + subject + ': ' + Math.round(share * 100) + '%'"
+        :title="subjectName(subject) + ': ' + Math.round(share * 100) + '%'"
       >
-        {{ subjectName(subject) }} {{ Math.round(share * 100) }}%
+        <span class="segment-label">
+        <span>{{ subjectName(subject) }}</span>
+        <span>{{ Math.round(share * 100) }}%</span>
+        </span>
 
       <!-- Handtag i överkanten, men inte på den överste biten-->
        <div
@@ -112,6 +115,13 @@ margin:auto;
     color: black;
     font-size: 0.8rem;
     position: relative
+}
+
+.segment-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 .handle{

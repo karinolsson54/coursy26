@@ -50,29 +50,31 @@ export default {
   data: function () {
     return {
       subjectCategories: [
-        'Biologi',
-        'Ekonomi',
-        'Fysik',
-        'IT',
-        'Kemi',
-        'Matematik',
-        'Miljö',
-        'Samhälle',
-        'Teknik'
-      ],
+    'Biologi, bioteknik & medicin',
+    'Data & IT',
+    'Elektro & reglerteknik',
+    'Energi, miljö & geovetenskap',
+    'Fysik',
+    'Industriell ekonomi',
+    'Kemi & material',
+    'Maskin & bygg',
+    'Matematik',
+    'Samhälle & humaniora'
+  ],
 
-      categoryColors: {
-        Biologi: '#7ed957',
-        Ekonomi: '#ff7a7a',
-        Fysik: '#ffb347',
-        IT: '#5ec8ff',
-        Kemi: '#ffe94d',
-        Matematik: '#ff8ad8',
-        Miljö: '#4fe0c0',
-        Samhälle: '#c8a2ff',
-        Teknik: '#b08a5a',
-        Optional: '#d0d0d0'
-      },
+  categoryColors: {
+    'Biologi, bioteknik & medicin': '#7ed957',
+    'Data & IT': '#5ec8ff',
+    'Elektro & reglerteknik': '#ffe94d',
+    'Energi, miljö & geovetenskap': '#4fe0c0',
+    'Fysik': '#ffb347',
+    'Industriell ekonomi': '#ff7a7a',
+    'Kemi & material': '#c6e65a',
+    'Maskin & bygg': '#b08a5a',
+    'Matematik': '#ff8ad8',
+    'Samhälle & humaniora': '#c8a2ff',
+    Optional: '#d0d0d0'
+  },
 
       distribution: Object.assign({}, this.initialDistribution)
     }
