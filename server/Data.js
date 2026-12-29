@@ -29,10 +29,11 @@ Data.prototype.roomExists = function (roomId) {
   return typeof this.rooms[roomId] !== "undefined"
 }
 
-Data.prototype.createRoom = function(roomId, lang="en") {
+Data.prototype.createRoom = function(roomId, lang="en", ownerSocketId) {
   if (!this.roomExists(roomId)) {
     let room = {};
     room.lang = lang;
+    room.ownerSocketId = ownerSocketId; //För att veta vem som skapat rummet
     room.questions = [];
     room.answers = [];
     room.participants = [];
@@ -50,19 +51,67 @@ Data.prototype.getRoom = function(roomId) {
   return {};
 }
 
-Data.prototype.participateInRoom = function(roomId, name) {
-  console.log("participant will be added to", roomId, name);
-  if (this.roomExists(roomId)) {
-    this.rooms[roomId].participants.push({name: name, answers: []})
+Data.prototype.lockLobbyProfile = function(roomId, participantId, name, distribution) { //Har utgått från participateInRoom och byggt vidare
+  if (!this.roomExists(roomId)) {
+    return null;
   }
+  
+  const room = this.rooms[roomId];
+  const existing = room.participants.find(function(participant) {
+    return participant.id === participantId;
+  });
+
+  const participant = { //Spara varje person i rummet och dess uppgifter
+    id: participantId,
+    name: name.trim(),
+    distribution: distribution,
+    locked: true
+  };
+
+
+  if (this.roomExists(roomId)) {
+    const index = room.participants.findIndex(function(participant) {
+      return participant.id === participantId;
+    });
+    if (index >= 0) {
+      room.participants[index] = participant;
+    } else {
+      room.participants.push(participant);
+    }
+  }
+  return participant;
 }
 
 Data.prototype.getParticipants = function(roomId) {
-  console.log("participants requested for", roomId);
   if (this.roomExists(roomId)) {
     return this.rooms[roomId].participants
   }
   return [];
+}
+
+Data.prototype.removeParticipant = function(roomId, participantId) {
+  if (!this.roomExists(roomId)) {
+    return null;
+  }
+
+  const room = this.rooms[roomId];
+  const participant = room.participants.find(function(item) {
+    return item.id === participantId;
+  });
+
+  if (!participant) {
+    return null;
+  }
+
+  room.participants = room.participants.filter(function(item) {
+    return item.id !== participantId;
+  });
+
+  return participant;
+}
+
+Data.prototype.isRoomOwner = function(roomId, socketId) {
+  return this.roomExists(roomId) && this.rooms[roomId].ownerSocketId === socketId;
 }
 
 Data.prototype.addQuestion = function(roomId, q) {

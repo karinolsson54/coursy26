@@ -19,8 +19,77 @@ function sockets(io, socket, data, staticData) {
   });
 
   socket.on('createRoom', function(d) {
-    data.createRoom(d.roomId, d.lang)
+    data.createRoom(d.roomId, d.lang, socket.id) //Spara rumskaparens socketID så den kan göra unika saker.
+    socket.join(d.roomId);
     socket.emit('roomData', data.getRoom(d.roomId));
+  });
+
+  socket.on('lockLobbyProfile', function(d) { // Deltagare i rummet ska kunna låsa sitt namn och sin distribuering
+    if (!d || !data.roomExists(d.roomId)) {
+      socket.emit("lobbyProfileError", "Rummet finns inte.");
+      return;
+    }
+
+    const name = typeof d.name === "string" ? d.name.trim() : "";
+
+    if (name.length < 1) {
+      socket.emit("lobbyProfileError", "Namnet måste vara minst ett tecken.");
+      return;
+    }
+
+    if (name.length > 30) {
+      socket.emit("lobbyProfileError", "Namnet får max vara 30 tecken.");
+      return;
+    }
+
+    if (!d.distribution || Object.keys(d.distribution).length === 0) {
+      socket.emit("lobbyProfileError", "Du måste välja minst ett ämne.");
+      return;
+    }
+
+    socket.join(d.roomId);
+
+    data.lockLobbyProfile(
+      d.roomId,
+      socket.id,
+      name,
+      d.distribution
+    );
+
+    io.to(d.roomId).emit(
+      "participantsUpdate",
+      data.getParticipants(d.roomId)
+    );
+
+    socket.emit("lobbyProfileLocked");
+  });
+
+  socket.on("removeParticipant", function(d) {
+    if (!d || !data.isRoomOwner(d.roomId, socket.id)) {
+      socket.emit("roomActionError", "Enbart rumsägaren kan ta bort användare från rummet.");
+      return;
+    }
+
+    const participant = data.removeParticipant(d.roomId, d.participantId);
+
+    if (!participant) {
+      return;
+    }
+
+    io.to(participant.id).emit("removedFromLobby", {
+      roomId: d.roomId,
+      message: "Du har tagits bort från lobbyn."
+    });
+
+    const participantSocket = io.sockets.sockets.get(participant.id);
+    if (participantSocket) {
+      participantSocket.leave(d.roomId);
+    }
+
+    io.to(d.roomId).emit(
+      "participantsUpdate",
+      data.getParticipants(d.roomId)
+    );
   });
 
   socket.on('addQuestion', function(d) {
@@ -30,12 +99,13 @@ function sockets(io, socket, data, staticData) {
 
   function joinRoom(roomId) {
     if (!data.roomExists(roomId)) {
-      socket.emit('roomJoinError', t('noRoom'));
+      socket.emit("roomJoinError", "Rummet finns inte");
       return;
     }
 
     socket.join(roomId);
-    socket.emit('questionUpdate', data.activateQuestion(roomId))
+    socket.emit('participantsUpdate', data.getParticipants(roomId));
+    socket.emit('questionUpdate', data.activateQuestion(roomId));
     socket.emit('submittedAnswersUpdate', data.getSubmittedAnswers(roomId));
   }
   socket.on('joinRoom', joinRoom);
