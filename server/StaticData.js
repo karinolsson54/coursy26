@@ -7,6 +7,9 @@ const loadJSON = fileName =>
 function StaticData() {
   this.studyData = {
     courses: loadJSON("all_courses.json"),
+    mandatoryCourses: loadJSON("NEW_mandatory_semester_1to6.json"),
+    electiveCourses: loadJSON("NEW_optional_semester_1to6.json"),
+
     programLinks: {
       en: loadJSON("program_links_en.json"),
       sv: loadJSON("program_links_sv.json")
@@ -19,9 +22,7 @@ function StaticData() {
       en: loadJSON("course_names_en.json"),
       sv: loadJSON("course_names_sv.json")
     },
-    mandatoryCourses: loadJSON("NEW_mandatory_semester_1to6.json"),
-    electiveCourses: loadJSON("NEW_optional_semester_1to6.json"),
-
+    
     classificationsProfiles_en: loadJSON("classifications-profiles_en.json"),
     //subjects_sv: loadJSON("general_subject.json")
   }; 
@@ -199,7 +200,7 @@ StaticData.prototype.getRandomCourseQuestion = function (lang) {
     a: answers
   };
 };
-var allPrograms = [];
+/*var allPrograms = [];
 
 // Build a list of programs with their courses and classifications.
 StaticData.prototype.buildPrograms = function () {
@@ -272,7 +273,7 @@ StaticData.prototype.subjectDistribution = function (programCode) {
   }
   return distribution;
 };
-
+*/
 StaticData.prototype.getTopProgramMatches = function (userDistribution) {
   function normalize(distribution) {
     if (!distribution || typeof distribution !== "object") {return null;}
