@@ -29,6 +29,7 @@
 <script>
 import IndividualStack from '@/components/IndividualStack.vue'
 import { t, subjectName } from '@/language'
+import subjectColors from '../data/subjectColors';
 
 export default {
   name: 'LeftSidePanel',
@@ -50,31 +51,18 @@ export default {
   data: function () {
     return {
       subjectCategories: [
-    'Biologi, bioteknik & medicin',
-    'Data & IT',
-    'Elektro & reglerteknik',
-    'Energi, miljö & geovetenskap',
-    'Fysik',
-    'Industriell ekonomi',
-    'Kemi & material',
-    'Maskin & bygg',
-    'Matematik',
-    'Samhälle & humaniora'
-  ],
-
-  categoryColors: {
-    'Biologi, bioteknik & medicin': '#7ed957',
-    'Data & IT': '#5ec8ff',
-    'Elektro & reglerteknik': '#ffe94d',
-    'Energi, miljö & geovetenskap': '#4fe0c0',
-    'Fysik': '#ffb347',
-    'Industriell ekonomi': '#ff7a7a',
-    'Kemi & material': '#c6e65a',
-    'Maskin & bygg': '#b08a5a',
-    'Matematik': '#ff8ad8',
-    'Samhälle & humaniora': '#c8a2ff',
-    Optional: '#d0d0d0'
-  },
+      'Biologi, bioteknik & medicin',
+      'Data & IT',
+      'Elektro & reglerteknik',
+      'Energi, miljö & geovetenskap',
+      'Fysik',
+      'Industriell ekonomi',
+      'Kemi & material',
+      'Maskin & bygg',
+      'Matematik',
+      'Samhälle & humaniora'
+      ],
+      subjectColors,
 
       distribution: Object.assign({}, this.initialDistribution)
     }

@@ -56,6 +56,7 @@
 <script>
   import io from 'socket.io-client';
   import { t, subjectName, lang as currentLang } from '@/language'
+  import subjectColors from '../data/subjectColors'; 
 
   const socket = io("localhost:3000");
 
@@ -73,18 +74,7 @@
       return {
         programMatches: [],
         matchError: '',
-        categoryColors: {
-        'Matematik': '#ff8ad8',
-        'Data & IT': '#5ec8ff',
-        'Fysik': '#ffb347',
-        'Elektro & reglerteknik': '#ffe94d',
-        'Kemi & material': '#c6e65a',
-        'Biologi, bioteknik & medicin': '#7ed957',
-        'Energi, miljö & geovetenskap': '#4fe0c0',
-        'Maskin & bygg': '#b08a5a',
-        'Industriell ekonomi': '#ff7a7a',
-        'Samhälle & humaniora': '#c8a2ff'
-      }
+        subjectColors
       }
     },
 
