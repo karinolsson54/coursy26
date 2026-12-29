@@ -1,0 +1,524 @@
+{
+  "TBY1Y": [
+    {
+      "kurskod": "1TE403",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE438",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE447",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE687",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TG318",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TM018",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TM117",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TS329",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "5KV779",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TEL1Y": [
+    {
+      "kurskod": "1EL104",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA014",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA022",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA326",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA329",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA426",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA427",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1MA017",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE058",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE300",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE303",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE615",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE616",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE670",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE686",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE744",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TES2Y": [
+    {
+      "kurskod": "1FA522",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE061",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE078",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE642",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE654",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE687",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "2JS905",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "BI1360",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "KE0049",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "KE0069",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "KE0079",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "MS0073",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "TN0285",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "TN0367",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "TN0373",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TKT2Y": [
+    {
+      "kurskod": "1KB204",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB210",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB211",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB240",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB428",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB444",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB502",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB772",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TM143",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TM144",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "3FF218",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "3FF219",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "3FK150",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TMA1Y": [
+    {
+      "kurskod": "1EL008",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1EL011",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA013",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA014",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA022",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA426",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA427",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB704",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1MA017",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1MI077",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1MI088",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TD342",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE686",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE687",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE780",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TS312",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TS336",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TS358",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TMA2Y": [
+    {
+      "kurskod": "1DL231",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1EL002",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA103",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1MA053",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1RT700",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TD062",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE654",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TME1Y": [
+    {
+      "kurskod": "1MA017",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE061",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TM120",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TM121",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TS311",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TMV2Y": [
+    {
+      "kurskod": "1TV009",
+      "hp": 15,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TV019",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TV810",
+      "hp": 15,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "BI1112",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "BI1465",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "MV0192",
+      "hp": 15,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TST2Y": [
+    {
+      "kurskod": "1DL210",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1DL301",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1DT066",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1EL015",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1FA401",
+      "hp": 10,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1MD031",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE655",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TTF2Y": [
+    {
+      "kurskod": "1FA103",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1TE655",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ],
+  "TTM2Y": [
+    {
+      "kurskod": "1KB204",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    },
+    {
+      "kurskod": "1KB207",
+      "hp": 5,
+      "kategori": "Valfria kurser"
+    }
+  ]
+}
