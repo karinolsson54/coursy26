@@ -35,7 +35,7 @@
             class="program-segment"
             :style="{
               height: share * 100 + '%',
-              backgroundColor: categoryColors[subject]
+              backgroundColor: subjectColors[subject]
             }"
             :title="(subjectName(subject) || subject) + ': ' + Math.round(share * 100) + '%'"
           >
@@ -56,7 +56,7 @@
 <script>
   import io from 'socket.io-client';
   import { t, subjectName, lang as currentLang } from '@/language'
-  import subjectColors from '../data/subjectColors'; 
+  import subjectColors from '@/data/subjectColors.js';
 
   const socket = io("localhost:3000");
 

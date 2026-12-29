@@ -28,8 +28,8 @@ export function t(key) {
 const subjectNames = {
   sv: { Optional: 'Valfritt' },
   en: {
-    'Biologi, bioteknik & medicin': 'Biology, biotech & medicine', 'Industriell ekonomi': 'Industrial economics', 'Fysik': 'Physics', 'Data & IT': 'IT', 'Kemi & material': 'Chemistry & materials', 'Elektro & reglerteknik': 'Electrical & Control Eng.',
-    'Matematik': 'Mathematics', 'Energi, miljö & geovetenskap': 'Energy, environment & earth science', 'Samhälle & humaniora': 'Society & humanities', 'Maskin & bygg': 'Mechanical & civil', Optional: 'Optional'
+    'Biologi, bioteknik & medicin': 'Biology, Biotech & Medicine', 'Industriell ekonomi': 'Industrial Economics', 'Fysik': 'Physics', 'Data & IT': 'Data & IT', 'Kemi & material': 'Chemistry & Materials', 'Elektro & reglerteknik': 'Electrical & Control Eng.',
+    'Matematik': 'Mathematics', 'Energi, miljö & geovetenskap': 'Energy, Environment & Earth science', 'Samhälle & Humaniora': 'Society & Humanities', 'Maskin & bygg': 'Mechanical & Civil', Optional: 'Optional'
   }
 
 }

@@ -7,7 +7,7 @@
         type="button"
         class="subject-button"
         :class="{ selected: selectedSubjects.includes(category) }"
-        :style="{ backgroundColor: categoryColors[category] }"
+        :style="{ backgroundColor: subjectColors[category] }"
         @click="toggleSubject(category)"
       >
         {{ subjectName(category) }}      
@@ -22,14 +22,14 @@
         @click="clearSubjectsList()">
         {{ t('clear') }}
     </button>
-    <IndividualStack v-model:distribution="distribution" :colors="categoryColors" />    </section>
+    <IndividualStack v-model:distribution="distribution" :colors="subjectColors" />    </section>
   </div>
 </template>
 
 <script>
 import IndividualStack from '@/components/IndividualStack.vue'
 import { t, subjectName } from '@/language'
-import subjectColors from '../data/subjectColors';
+import subjectColors from '@/data/subjectColors.js';
 
 export default {
   name: 'LeftSidePanel',
@@ -50,6 +50,7 @@ export default {
 
   data: function () {
     return {
+      subjectColors,
       subjectCategories: [
       'Biologi, bioteknik & medicin',
       'Data & IT',
@@ -62,8 +63,7 @@ export default {
       'Matematik',
       'Samhälle & humaniora'
       ],
-      subjectColors,
-
+    
       distribution: Object.assign({}, this.initialDistribution)
     }
   },
