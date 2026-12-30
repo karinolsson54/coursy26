@@ -1,40 +1,4 @@
 <template>
-  <!-- <div>
-    Poll link: 
-    <input type="text" v-model="roomId">
-    <button v-on:click="createPoll">
-      Create poll
-    </button>
-    <div>
-      {{ uiLabels.question }}:
-      <input type="text" v-model="question">
-      <div>
-        Answers:
-        <input v-for="(_, i) in answers" 
-               v-model="answers[i]" 
-               v-bind:key="'answer' + i">
-        <button v-on:click="addAnswer">
-          Add answer alternative
-        </button>
-      </div>
-    </div>
-    <button v-on:click="addQuestion">
-      Add question
-    </button>
-    <button v-on:click="getRandomCourseQuestion">
-      {{ uiLabels.randomCourseQuestion }}
-    </button>
-    <input type="number" v-model="questionNumber">
-    <button v-on:click="startPoll">
-      Start poll
-    </button>
-    <button v-on:click="runQuestion">
-      Run question
-    </button>
-    <router-link v-bind:to="'/result/' + roomId">Check result</router-link>
-    Data: {{ pollData }}
-  </div>-->
-
   <main class="create-room">
     <h1>{{ t('createRoom') }}</h1>
     <p> {{ t('createRoomInfo') }}</p>
@@ -46,6 +10,22 @@
       {{ t('roomCode') }}: {{ roomId }}
     </p>
   </main>
+  <section v-if="roomId" class="participant-list">
+    <p>{{ lobbyCount }} antal personer i lobbyn</p>
+    <h2>Deltagare som är redo:</h2>
+    <p v-if="roomData.participants?.length === 0">
+      Ingen deltagare ännu. 
+    </p>   
+    <article v-for="participant in roomData.participants" :key="participant.id">
+      <strong>{{ participant.name }}</strong>
+      <span v-if="participant.locked"> - låst</span>
+      <span v-else> - har inte låst</span>
+
+      <button type="button" @click="removeParticipant(participant.id)">
+        Ta bort
+      </button>
+    </article>
+  </section>
 </template>
 
 <script>
@@ -64,6 +44,7 @@ export default {
       questionNumber: 0,
       roomData: {},
       uiLabels: {},
+      lobbyCount: 0
     }
   },
   created: function () {
@@ -75,8 +56,14 @@ export default {
       this.answers = question.a;
       this.addQuestion();
     });
+    socket.on("lobbyCounterUpdate", this.updateLobbyCount);
     socket.emit( "getUILabels", this.lang );
   },
+
+  beforeUnmount: function () {
+    socket.off("lobbyCounterUpdate", this.updateLobbyCount);
+  },
+
   methods: {
     t,
     generateRoomCode: function () {
@@ -87,6 +74,12 @@ export default {
     createRoom: function () {
       socket.emit("createRoom", {roomId: this.roomId, lang: this.lang })
       socket.emit("joinRoom", this.roomId);
+    },
+    removeParticipant: function(participantId) {
+      socket.emit("removeParticipant", {
+        roomId: this.roomId,
+        participantId: participantId
+      });
     },
     startPoll: function () {
       socket.emit("startPoll", this.roomId)
@@ -102,6 +95,9 @@ export default {
     },
     runQuestion: function () {
       socket.emit("runQuestion", {pollId: this.roomId, questionNumber: this.questionNumber})
+    },
+    updateLobbyCount: function(count) {
+      this.lobbyCount = count;
     }
   }
 }

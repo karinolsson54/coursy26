@@ -47,7 +47,7 @@ export default {
     </aside>
     <main class="right-column">
       <RouterView v-slot="{ Component, route }">
-        <component :is="Component" v-bind="route.name === 'Start' ? { userDistribution } : {}"/>
+        <component :is="Component" v-bind="route.name === 'Start' || route.name === 'LobbyView' ? { userDistribution } : {}"/>
       </RouterView>
     </main>
   </div>
