@@ -1,3 +1,5 @@
+import { send } from "vite";
+
 function sockets(io, socket, data, staticData) {
   
   socket.on('getUILabels', function(lang) {
@@ -17,6 +19,24 @@ function sockets(io, socket, data, staticData) {
     const matches = staticData.getTopProgramMatches(userDistribution);
     socket.emit('programMatches', matches);
   });
+
+  function lobbyCount(roomId, leavingSocketId) {
+    const members = io.adapter.rooms.get(roomId);
+    if (!members) {
+      return 0;
+    }
+    let count = 0;
+    for (const memberId of members) {
+      if (memberId !== leavingSocketId && !data.isRoomOwner(roomId, memberId)) {
+        count++;
+      }
+    }
+    return count;
+  }
+
+  function sendLobbyCount(roomId, leavingSocketId) {
+    io.to(roomId).emit("lobbyCounterUpdate", lobbyCount(roomId, leavingSocketId));
+  }
 
   socket.on('createRoom', function(d) {
     data.createRoom(d.roomId, d.lang, socket.id) //Spara rumskaparens socketID så den kan göra unika saker.
@@ -81,15 +101,32 @@ function sockets(io, socket, data, staticData) {
       message: "Du har tagits bort från lobbyn."
     });
 
-    const participantSocket = io.sockets.sockets.get(participant.id);
+    /*
+    const participantSocket = io.sockets.get(participant.id);
     if (participantSocket) {
       participantSocket.leave(d.roomId);
     }
+
+    sendLobbyCount(d.roomId);
+    */
 
     io.to(d.roomId).emit(
       "participantsUpdate",
       data.getParticipants(d.roomId)
     );
+  });
+
+  socket.on("leaveRoom", function(roomId) {
+    if (!data.roomExists(roomId) || data.isRoomOwner(roomId, socket.id)) {
+      return;
+    }
+
+    data.removeParticipant(roomId, socket.id);
+    socket.leave(roomId);
+
+    io.to(roomId).emit("participantsUpdate", data.getParticipants(roomId));
+
+    sendLobbyCount(roomId);
   });
 
   socket.on('addQuestion', function(d) {
@@ -104,10 +141,20 @@ function sockets(io, socket, data, staticData) {
     }
 
     socket.join(roomId);
+    sendLobbyCount(roomId);
     socket.emit('participantsUpdate', data.getParticipants(roomId));
     socket.emit('questionUpdate', data.activateQuestion(roomId));
     socket.emit('submittedAnswersUpdate', data.getSubmittedAnswers(roomId));
   }
+
+  socket.on("disconnecting", function() {
+    for (const roomId of socket.rooms) {
+      if (data.roomExists(roomId)) {
+        sendLobbyCount(roomId, socket.id);
+      }
+    }
+  });
+
   socket.on('joinRoom', joinRoom);
   socket.on('joinPoll', joinRoom);
 

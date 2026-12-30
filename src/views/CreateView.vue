@@ -11,7 +11,8 @@
     </p>
   </main>
   <section v-if="roomId" class="participant-list">
-    <h2>Deltagare i lobbyn</h2>
+    <p>{{ lobbyCount }} antal personer i lobbyn</p>
+    <h2>Deltagare som är redo:</h2>
     <p v-if="roomData.participants?.length === 0">
       Ingen deltagare ännu. 
     </p>   
@@ -43,6 +44,7 @@ export default {
       questionNumber: 0,
       roomData: {},
       uiLabels: {},
+      lobbyCount: 0
     }
   },
   created: function () {
@@ -54,8 +56,14 @@ export default {
       this.answers = question.a;
       this.addQuestion();
     });
+    socket.on("lobbyCounterUpdate", this.updateLobbyCount);
     socket.emit( "getUILabels", this.lang );
   },
+
+  beforeUnmount: function () {
+    socket.off("lobbyCounterUpdate", this.updateLobbyCount);
+  },
+
   methods: {
     t,
     generateRoomCode: function () {
@@ -87,6 +95,9 @@ export default {
     },
     runQuestion: function () {
       socket.emit("runQuestion", {pollId: this.roomId, questionNumber: this.questionNumber})
+    },
+    updateLobbyCount: function(count) {
+      this.lobbyCount = count;
     }
   }
 }

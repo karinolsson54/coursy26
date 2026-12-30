@@ -4,37 +4,65 @@
         <h1>Programkompassen</h1>
     </section>
     <section class="room-controls">
-    <button class="CreateRoom" @click="router.push({ name: 'CreateView' })">{{ t('createRoom') }}</button>
-    <input class="JoinRoom" type="text" v-model="roomId" :placeholder="t('roomID')" @keyup.enter="joinRoom" />
-      <button class="StartView" @click="router.push({ name: 'Start' })">{{ t('startPage') }}</button>
-      <button class="LangButton" @click="setLang(lang === 'sv' ? 'en' : 'sv')">
+    <button class="CreateRoom" @click="goToCreate">{{ t('createRoom') }}</button>
+    <input class="JoinRoom" type="text" v-model="roomId" :placeholder="t('roomID')" @keyup.enter="joinRoom"/>
+    <button class="StartView" @click="goToStart">{{ t('startPage') }}</button>
+    <button class="LangButton" @click="toggleLanguage">
       <img class="globe" src="@/assets/lang_icon.svg">
         {{ lang === 'sv' ? 'English' : 'Svenska' }}
-      </button>
+    </button>
     </section>
   </header>
 </template>
 
-<script setup>
-import { ref } from 'vue'
-import { useRouter } from 'vue-router'
-import { t, lang, setLang } from '@/language' /* Om options API görs måste metod t läggas till, se CreateView.vue methods */
+<script>
+import { t, lang as appLang, setLang } from '@/language'
 
-const router = useRouter()
+export default {
+  name: 'TopBar',
 
-const roomId = ref('')
-
-function joinRoom() {
-    const id = roomId.value.trim()
-    if (!id) {
-        alert(t('invalidRoom')) /* Trim() tar bort ev. blanksteg i början och slutet */
-        return
+  data: function() {
+    return {
+      roomId: ''
     }
-    router.push({ name: 'LobbyView',
-        params: { id } 
-    })
-}
+  },
 
+  computed: {
+    lang: function() {
+      return appLang.value;
+    }
+  },
+
+  methods: {
+    t,
+
+    joinRoom: function() {
+      const id = this.roomId.trim();
+
+      if (!id) {
+        alert(t('invalidRoom'));
+        return;
+      }
+
+      this.$router.push({
+        name: 'LobbyView',
+        params: { id: id }
+      });
+    },
+
+    goToCreate: function() {
+      this.$router.push({ name: 'CreateView' });
+    },
+
+    goToStart: function() {
+      this.$router.push({ name: 'Start' });
+    },
+
+    toggleLanguage: function() {
+      setLang(appLang.value === 'sv' ? 'en' : 'sv');
+    }
+  }
+}
 </script>
 
 <style scoped>

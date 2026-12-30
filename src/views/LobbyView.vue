@@ -57,11 +57,30 @@ export default {
     socket.on("removedFromLobby", this.handleRemovedFromLobby);
     socket.emit("joinRoom", this.roomId);
   },
-  beforeUnmount: function () {
+  beforeUnmount: function () { //Skickar leaveRoom och städar bort alla lyssnare när man går från en vy till en annan
+    socket.emit("leaveRoom", this.roomId);
+
     socket.off("roomJoinError", this.handleRoomJoinError);
-      socket.off("lobbyProfileError", this.handleLobbyProfileError);
-      socket.off("lobbyProfileLocked", this.handleLobbyProfileLocked);
-      socket.off("removedFromLobby", this.handleRemovedFromLobby);
+    socket.off("lobbyProfileError", this.handleLobbyProfileError);
+    socket.off("lobbyProfileLocked", this.handleLobbyProfileLocked);
+    socket.off("removedFromLobby", this.handleRemovedFromLobby);
+  },
+  watch: { //Det behövs en watch för att kunna byta rum om du redan är inne i ett rum. Du stannar i vyn men vill "ladda om" den. 
+    '$route.params.id': function(newId, oldId) {
+      if (!newId || newId === oldId) {
+        return;
+      }
+
+      socket.emit("leaveRoom", oldId);
+
+      this.roomId = newId;
+      this.name = "";
+      this.errorMessage = "";
+      this.removedMessage = "";
+      this.isLocked = false;
+
+      socket.emit("joinRoom", newId);
+    }
   },
   methods: {
     t,
