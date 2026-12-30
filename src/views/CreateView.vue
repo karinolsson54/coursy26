@@ -31,7 +31,7 @@
 <script>
 import io from 'socket.io-client';
 import { t, lang, setLang } from '@/language'
-const socket = io("localhost:3000");
+const socket = io("https://programkompassen.onrender.com");
 
 export default {
   name: 'CreateView',

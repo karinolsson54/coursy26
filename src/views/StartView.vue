@@ -57,8 +57,7 @@
   import io from 'socket.io-client';
   import { t, subjectName, lang as currentLang } from '@/language'
   import subjectColors from '@/data/subjectColors.js';
-
-  const socket = io("localhost:3000");
+  const socket = io("https://programkompassen.onrender.com");
 
   export default {
     name: 'StartView',
