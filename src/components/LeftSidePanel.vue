@@ -130,7 +130,7 @@ export default {
 }
 </script>
 
-<style>
+<style scoped>
 .subject-panel {
   display: grid;
   grid-template-columns: 1fr 1fr;
