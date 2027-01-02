@@ -113,6 +113,17 @@
       },
 
       handleProgramMatches: function (matches) {
+        for (const match of matches) {
+          const keys = Object.keys(match.distribution).sort(function(a,b) {
+            return a.localeCompare(b, 'sv');
+          });
+
+          const sortedDistribution = {};
+          for (const key of keys) {
+            sortedDistribution[key] = match.distribution[key];
+          }
+          match.distribution = sortedDistribution;
+        }
         this.programMatches = matches;
       },
 
@@ -142,6 +153,8 @@
         return '0.75rem';
       }
     },
+    
+
     computed: {
       lang() { return currentLang.value }
     }
